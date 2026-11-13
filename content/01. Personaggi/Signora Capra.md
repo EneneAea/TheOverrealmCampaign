@@ -10,7 +10,7 @@ Secondo il [[Signorino Alce]] non è una persona affidabile. Il [[Signor Lupo]] 
 
 Durante la serata, prima della cena che non ci fu, [[Nybo]] la vide rilassata, quasi in pace; nella sua camera, deserta, trovò soltanto un paio di scarpe impolverate fatte per degli zoccoli.
 
-L'ultimo giorno una voce femminile, probabilmente la sua, uscì dalla camera del [[Signor Cervo]] insultandolo e minacciando di andarsene; i due discussero a lungo al limitare del bosco. Nel teatro del [[Signor Volpe]] ricomparve, evocata dalla ruota della fortuna: con la scopa riempì di luce viola il [[Signor Lupo]] e ne richiuse le ferite. [[Shae'Kirr]], che riconobbe l'incantesimo, la colpì sulla mano nel mezzo del secondo tentativo, e poi le aprì la testa in due.
+L'ultimo giorno una voce femminile, probabilmente la sua, uscì dalla camera del Signor Cervo insultandolo e minacciando di andarsene; i due discussero a lungo al limitare del bosco. Nel teatro del Signor Volpe ricomparve, evocata dalla ruota della fortuna: con la scopa riempì di luce viola il Signor Lupo e ne richiuse le ferite. [[Shae'Kirr]], che riconobbe l'incantesimo, la colpì sulla mano nel mezzo del secondo tentativo, e poi le aprì la testa in due.
 
 %% DA VERIFICARE: il contenuto del pettegolezzo; l'esistenza di una «Signora Pecora» distinta dalla Capra, citata al tavolo. %%
 

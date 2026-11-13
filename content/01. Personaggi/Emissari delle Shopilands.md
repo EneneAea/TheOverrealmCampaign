@@ -3,8 +3,7 @@ tags:
   - personaggio
   - organizzazione
 ---
-
-Gli inviati del regno delle [[Shopilands]], al servizio di Re [[Shopi]]. A [[Morthar]] il gruppo ne ha conosciuti tre: l'arrogante [[Lucius]], il [[Costrutto|costrutto]] [[Juda]] e la giovane arcanista [[Lyra]]. Alloggiano in una casa della zona residenziale.
+Gli inviati del regno delle [[Shopilands]], al servizio di Re [[Shopi]]. A [[Morthar]] il gruppo ne ha conosciuti tre: l'arrogante [[Lucius]], il costrutto [[Juda]] e la giovane arcanista [[Lyra]]. Alloggiano in una casa della zona residenziale.
 
 Il loro obiettivo è annettere Morthar al regno e portarla al livello di sviluppo delle Shopilands. La [[Lettera di Shopi 1|lettera del Re]] trovata nella valigetta di [[Archimbold]] fissa le condizioni della trattativa: una sede della scuola di arti arcane, un'ambasciata e una rete ferroviaria a carico della città. Fu il fabbro [[Anthony]] a permettere loro di entrare in città, cosa che il [[Miroslavo|capovillaggio]] non gli perdonò; e al [[Passo Canturiano]] un [[Villico|villico]] disperato gridava che «è sempre stata colpa degli emissari».
 

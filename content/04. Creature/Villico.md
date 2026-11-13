@@ -8,7 +8,7 @@ aliases:
 tags:
   - creatura
 ---
-E' semplicemente una persona. Pelata. E con un naso spaventosamente grosso. Ma sì, è semplicemente una persona.
+È semplicemente una persona. Pelata. E con un naso spaventosamente grosso. Ma sì, è semplicemente una persona.
 
 Il suo aspetto può variare in base al lavoro che fa.
 
@@ -27,7 +27,7 @@ I villici sono l'altra stirpe di umani, quella dal gran naso. Parlano una lingua
 Il loro volto ritorna, deformato fino a diventare mostruoso, nelle [[Ravager|creature gigantesche]] che hanno assaltato [[Morthar]] insieme ai predoni. E un villico è raffigurato nel [[Totem d'oro|totem d'oro]] con gli occhi di smeraldo che [[Shae'Kirr]] ha trovato al risveglio nella [[Foresta grigia]]. Il [[Signorino Alce]], invece, non sa nemmeno che cosa sia un villico.
 
 # Incontri
-- Al [[Passo Canturiano]], un villico dal naso pronunciato che piangeva rannicchiato tra le case ha attaccato Kumbo in forma di [[Ragno|ragno]], gridando che era «sempre stata colpa degli [[Emissari delle Shopilands|emissari]]», e gli ha tranciato una zampa. Nybo, sconvolto, lo ha stretto alla gola fino a perdere conoscenza; il villico si è rialzato appena, poi è morto. Shae'Kirr ha messo a terra un secondo villico senza ucciderlo, e lo ha poi interrogato.
+- Al [[Passo Canturiano]], un villico dal naso pronunciato che piangeva rannicchiato tra le case ha attaccato Kumbo in forma di [[Ragno|ragno]], gridando che era «sempre stata colpa degli [[Emissari delle Shopilands|emissari]]», e gli ha tranciato una zampa. Nybo, sconvolto, lo ha stretto alla gola finché le forze non lo hanno abbandonato ed è svenuto; il villico si è rialzato appena, poi è morto. Shae'Kirr ha messo a terra un secondo villico senza ucciderlo, e lo ha poi interrogato.
 - Nella palude, il gruppo ha catturato e interrogato una vecchia strega della stirpe dei villici.
 
 ## Compare in

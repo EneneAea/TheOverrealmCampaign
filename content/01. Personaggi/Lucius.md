@@ -4,7 +4,7 @@ tags:
 ---
 Uno dei tre [[Emissari delle Shopilands]] presenti a [[Morthar]], insieme a [[Juda]] e [[Lyra]]. Arrogante e teatrale, avvolto nella propria importanza come in un mantello, si presentò a [[Shae'Kirr]] e [[Kumbo Yag|Kumbo]] subito dopo il loro arrivo in città e li guidò attraverso la rotonda. Juda sembra pendere dalle sue labbra.
 
-Alla festa della "La Capra Canta" giocò a scacchi con Shae'Kirr. Quando i tre furono rapiti dal [[Miroslavo|capovillaggio]], si materializzò per primo nella stanza insieme agli altri emissari, sfondando il tavolino con il suo peso, e li liberò. Più tardi, rientrando, vide [[Nybo]] con in mano la seconda lettera di Lyra e chiese di leggerla, ma trovò soltanto un testo ampolloso e privo di senso.
+Alla festa all'osteria "La Capra Canta" giocò a scacchi con Shae'Kirr. Quando i tre furono rapiti dal [[Miroslavo|capovillaggio]], si materializzò per primo nella stanza insieme agli altri emissari, sfondando il tavolino con il suo peso, e li liberò. Più tardi, rientrando, vide [[Nybo]] con in mano la seconda lettera di Lyra e chiese di leggerla, ma trovò soltanto un testo ampolloso e privo di senso.
 
 È stato lui a provocare Shae'Kirr, da dietro la porta della casa degli emissari («un vero guerriero può bussare molto più forte di così»), finché l'Aarakocra non la sfondò. All'osteria, con Juda, trattò con Shae'Kirr sul futuro di Morthar, concedendo tre mesi di tempo prima di una decisione definitiva sull'annessione.
 

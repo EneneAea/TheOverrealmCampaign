@@ -2,23 +2,25 @@
 tags:
   - personaggio
 ---
-Uno dei tre [[Emissari delle Shopilands|emissari delle Shopilands]] che i protagonisti hanno trovato a [[Morthar]].
+Una dei tre [[Emissari delle Shopilands|emissari delle Shopilands]] che i protagonisti hanno trovato a [[Morthar]].
 
-In particolare, Lyra è una ragazza [[Umano|umana]] dai capelli bianchi mossi, gli occhi giallastri ed un fare sbarazzino. Ha 19 anni, ma nonostante questo ha un grande talento nell’uso delle tecniche che riguardano il [[Flusso Arcanocosmico]]. Questo perché ha studiato alla [[Accademia delle Arti Arcanocosmiche di Emenadiele]] nelle [[Shopilands]].
+È una ragazza [[Umano|umana]] dai capelli bianchi e mossi, con gli occhi giallastri e un fare sbarazzino. Ha solo 19 anni, ma ha un grande talento nelle tecniche che riguardano il [[Flusso Arcanocosmico|flusso arcanocosmico]], che ha studiato all'[[Accademia delle Arti Arcanocosmiche di Emenadiele]] nelle [[Shopilands]].
 
-Inoltre, ha un legame importante con il re [[Shopi]]: lei è una degli emissari di cui quest’ultimo si fida maggiormente, se non quella di cui si fida di più… o almeno questo è ciò che sappiamo tramite le sue parole.
+Ha un legame importante con il re [[Shopi]]: è una degli emissari di cui lui si fida di più, forse quella di cui si fida in assoluto di più; o almeno, questo è ciò che sappiamo dalle sue parole.
 
-A seguito delle vicende trascorse, ha avuto un rapporto intimo con [[Nybo]], da cui ha anche “sottratto” l’[[Ametista Rosa]] per poterla analizzare affiancata dal [[Shopi|re]].
+In seguito ha avuto un rapporto intimo con [[Nybo]], a cui ha anche «sottratto» l'[[Ametista Rosa]] per poterla analizzare insieme al re.
+
+%% DA VERIFICARE: il furto dell'ametista rosa non è raccontato nelle Saghe (nella Saga di Morthar Nybo la recupera nella casa del capovillaggio); nella Foresta grigia Kumbo dice solo che Nybo non avrebbe dovuto mostrarla «a chi poi l'aveva ingannato», senza nominarla. %%
 
 ![[Lyra.jpg|Lyra - Artist: Gabriele Xavier Zoppi]]
 Artist: Gabriele Xavier Zoppi
 
 ## Nella storia
-[[Nybo]] la vide per la prima volta durante la sua passeggiata notturna a [[Morthar]]: dalla finestra della casa degli emissari lo guardò con disgusto e chiuse le imposte, scambiandolo probabilmente per un guardone. La mattina dopo mostrò al gruppo uno strano fiore viola, cresciuto davanti a casa sua, identico a quelli che circondano la tomba di [[Archimbold]].
+Nybo la vide per la prima volta durante la sua passeggiata notturna a Morthar: dalla finestra della casa degli emissari lo guardò con disgusto e chiuse le imposte, scambiandolo probabilmente per un guardone. La mattina dopo mostrò al gruppo uno strano fiore viola, cresciuto davanti a casa sua, identico a quelli che circondano la tomba di [[Archimbold]].
 
-Comunica con Nybo attraverso lettere incantate, il cui vero testo appare solo nelle condizioni giuste. La [[Lettera di Lyra a Nybo 1|prima]], uno scioglilingua in apparenza, lo avvertiva di collaborare qualunque cosa gli chiedessero: poco dopo i tre furono rapiti dal [[Miroslavo|capovillaggio]], e furono proprio gli emissari a liberarli. Nella [[Lettera di Lyra a Nybo 2|seconda]] gli rivelò di lavorare per il Re e di indagare sulle manomissioni nei registri degli altri emissari; Nybo riuscì a nasconderne il contenuto a [[Lucius]] allontanandosi dall'[[Ametista Rosa]], che disturbava l'incantesimo.
+Comunica con Nybo attraverso lettere incantate, il cui vero testo appare solo nelle condizioni giuste. La [[Lettera di Lyra a Nybo 1|prima]], uno scioglilingua in apparenza, lo avvertiva di collaborare qualunque cosa gli chiedessero: poco dopo i tre furono rapiti dal [[Miroslavo|capovillaggio]], e furono proprio gli emissari a liberarli. Nella [[Lettera di Lyra a Nybo 2|seconda]] gli rivelò di lavorare per il Re e di indagare sulle manomissioni nei registri degli altri emissari; Nybo riuscì a nasconderne il contenuto a [[Lucius]] allontanandosi dall'Ametista Rosa, che disturbava l'incantesimo.
 
-Si teletrasporta, e ha osservato Nybo di nascosto davanti ai campi guariti di Morthar. Alla festa della "La Capra Canta" rimase sinceramente colpita dalle mosse da maestro che Nybo, alla sua prima partita a scacchi, fece contro di lei. Ha un modo tutto suo di mostrare affetto: lo ha cacciato di casa a calci, salvo poi trascinarlo con sé alla seconda richiesta.
+Si teletrasporta, e ha osservato Nybo di nascosto davanti ai campi guariti di Morthar. Alla festa all'osteria "La Capra Canta" rimase sinceramente colpita dalle mosse da maestro che Nybo, alla sua prima partita a scacchi, fece contro di lei. Ha un modo tutto suo di mostrare affetto: lo ha cacciato di casa a calci, salvo poi trascinarlo con sé alla seconda richiesta.
 
 Durante l'assalto a Morthar comparve alle spalle del gruppo e aprì tre portali, da cui uscirono enormi lupi scuri come il vuoto, che parlavano con la sua voce. Mentre controllava i lupi non poteva difendersi, e una freccia la colpì; poi aiutò a condurre i superstiti nella [[Morthar#Cava|cava]].
 

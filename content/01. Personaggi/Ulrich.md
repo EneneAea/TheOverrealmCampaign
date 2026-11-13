@@ -2,14 +2,13 @@
 tags:
   - personaggio
 ---
-
 Un anziano fabbro dalle sembianze canine, che il gruppo ha incontrato nella zona residenziale di [[Morthar]]. È il vecchio maestro di [[Anthony]], a cui ha insegnato a combattere, e l'amico d'infanzia di [[Archimbold]].
 
-Ulrich conosceva [[Shae'Kirr]] prima ancora che l'Aarakocra conoscesse lui. Da bambino, a [[Lowbath]], era stato terrorizzato dalla figura immobile sospesa nel cielo, avvolta da un bagliore violaceo, che gli abitanti chiamavano lo [[Shae'Kirr|Spettro]]: era Shae'Kirr. Per l'Aarakocra erano passati pochi minuti, in cui aveva visto Ulrich e Archimbold andare a scuola, crescere e invecchiare; per loro, circa cinquant'anni. Ventisette anni prima, ormai anziani, i due furono accompagnati via da tre ragazzi: [[Shopi]], [[Daniel]] e [[Kay Ay]].
+Ulrich conosceva [[Shae'Kirr]] prima ancora che l'Aarakocra conoscesse lui. Da bambino, a [[Lowbath]], era stato terrorizzato dalla figura immobile sospesa nel cielo, avvolta da un bagliore violaceo, che gli abitanti chiamavano lo Spettro: era Shae'Kirr. Per l'Aarakocra erano passati pochi minuti, in cui aveva visto Ulrich e Archimbold andare a scuola, crescere e invecchiare; per loro, circa cinquant'anni. Ventisette anni prima, ormai anziani, i due furono accompagnati via da tre ragazzi: [[Shopi]], [[Daniel]] e [[Kay Ay]].
 
 Fu lui a raccontare al gruppo la decadenza di Archimbold, e a custodirne la memoria e gli oggetti: aprì davanti ai tre la valigetta con le [[Pozione di guarigione|pozioni di guarigione]] e la [[Lettera di Shopi 1|lettera di Re Shopi]], li portò alla tomba del professore e affidò a Shae'Kirr il suo [[Alambicco|alambicco]].
 
-Con Shae'Kirr ha un legame particolare: parlando con lui l'Aarakocra capì che la violenza non è l'unica forma di punizione, e alla festa della "La Capra Canta" Ulrich gli insegnò a muoversi correttamente con l'armatura. Con [[Nybo]] fu invece un pessimo consigliere sentimentale: partecipò al suo «restauro» prima dell'incontro con [[Lyra]] e, quando il Kenoptero tornò cacciato a calci, gli assicurò con grande serietà che era il segnale più chiaro dell'interesse di una ragazza («Devi tirare fuori le palle»). Quando Nybo tornò di nuovo, quasi nudo, ammise: «Pensavo saresti morto là dentro».
+Con Shae'Kirr ha un legame particolare: parlando con lui l'Aarakocra capì che la violenza non è l'unica forma di punizione, e alla festa all'osteria "La Capra Canta" Ulrich gli insegnò a muoversi correttamente con l'armatura. Con [[Nybo]] fu invece un pessimo consigliere sentimentale: partecipò al suo «restauro» prima dell'incontro con [[Lyra]] e, quando il Kenoptero tornò cacciato a calci, gli assicurò con grande serietà che era il segnale più chiaro dell'interesse di una ragazza («Devi tirare fuori le palle»). Quando Nybo tornò di nuovo, quasi nudo, ammise: «Pensavo saresti morto là dentro».
 
 Durante l'assalto a Morthar si mosse con il gruppo e con Anthony per mettere in salvo i civili, poi si separò per raggiungere altre zone della città.
 

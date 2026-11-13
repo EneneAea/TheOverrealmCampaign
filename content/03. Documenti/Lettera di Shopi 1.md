@@ -27,3 +27,7 @@ Una lettera trovata dentro ad una valigia precedentemente appartenuta ad [[Archi
 >
 > — [[Shopi|Re Shopi]], ausiliario del Popolo [[Shopilands|Shopilandese]]  
 > *Anno Ventisei*
+
+## Compare in
+- [[01. Saga di Morthar#Capitolo V — Pseudosfera|Saga di Morthar, cap. V]]
+- [[01. Saga di Morthar#Capitolo XI — Tre mesi e una porta sfondata|Saga di Morthar, cap. XI]]

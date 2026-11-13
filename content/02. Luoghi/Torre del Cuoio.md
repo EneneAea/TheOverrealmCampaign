@@ -27,5 +27,6 @@ Il bagno si fa nelle vasche al piano terra, la rifinitura sul soppalco. In tre g
 - [[02. Saga dei Pos Ronda#Capitolo XVIII — Il fuoco del sole|Saga dei Pos Ronda, cap. XVIII]]
 - [[02. Saga dei Pos Ronda#Capitolo XIX — L'erba di Khalid|Saga dei Pos Ronda, cap. XIX]]
 - [[02. Saga dei Pos Ronda#Capitolo XX — Tre giorni a Massimo Confine|Saga dei Pos Ronda, cap. XX]]
+- [[02. Saga dei Pos Ronda#Capitolo XXII — Il telone|Saga dei Pos Ronda, cap. XXII]]
 - [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
 - [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]

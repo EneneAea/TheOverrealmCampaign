@@ -6,12 +6,12 @@ aliases:
 ---
 Uno dei tre [[Emissari delle Shopilands]] che i protagonisti hanno trovato a [[Morthar]].
 
-In particolare, Juda è un [[Costrutto|costrutto]] metallico grosso e pesante, apparentemente un po’ tonto ed accondiscendente nei confronti di [[Lucius]].
+È un costrutto metallico, grosso e pesante, in apparenza un po' tonto e accondiscendente nei confronti di [[Lucius]].
 
-Si presume che possa essere coinvolto direttamente nelle vicende di cui ci ha parlato [[Lyra]]. Se così fosse, sarebbe quindi un traditore della volontà del re [[Shopi]].
+Si sospetta che possa essere coinvolto direttamente nelle manomissioni di cui ha parlato [[Lyra]]: se così fosse, avrebbe tradito la volontà del re [[Shopi]].
 
 ## Nella storia
-Durante la passeggiata notturna di [[Nybo]], Juda sorvegliava l'ingresso della [[Morthar#Cava|cava]], compiacendosi ad alta voce della propria efficienza con fare eccentrico e narcisistico. Fu lui ad accogliere i tre all'uscita dalla cava e a invitarli a festeggiare alla "La Capra Canta". Con [[Lucius]] e [[Lyra]] si materializzò nella casa del [[Miroslavo|capovillaggio]] per liberarli, e con Lucius trattò con [[Shae'Kirr]] la proroga di tre mesi sul futuro di [[Morthar]]: in quell'occasione sconfisse l'Aarakocra a braccio di ferro.
+Durante la passeggiata notturna di [[Nybo]], Juda sorvegliava l'ingresso della [[Morthar#Cava|cava]], compiacendosi ad alta voce della propria efficienza con fare eccentrico e narcisistico. Fu lui ad accogliere i tre all'uscita dalla cava e a invitarli a festeggiare all'osteria "La Capra Canta". Con Lucius e Lyra si materializzò nella casa del [[Miroslavo|capovillaggio]] per liberarli, e con Lucius trattò con [[Shae'Kirr]] la proroga di tre mesi sul futuro di Morthar: in quell'occasione sconfisse l'Aarakocra a braccio di ferro.
 
 Ben lontano da Morthar, sulle lavagne della [[Torre della Forgia]] a [[Massimo Confine]], Nybo ha letto il suo nome: non tra quelli degli operai, ma in una nota a parte, come se fosse stato lui a mandare l'ordine. Il committente.
 

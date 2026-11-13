@@ -16,3 +16,6 @@ Una lettera trovata all’interno della torre prima del [[Passo Canturiano]].
 > Se ci fosse un inferno ci andrei per pisciare sulle vostre anime.
 > 
 > Non mi firmo neanche
+
+## Compare in
+- [[01. Saga di Morthar#Capitolo III — Il Passo Canturiano|Saga di Morthar, cap. III]]

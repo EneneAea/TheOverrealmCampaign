@@ -35,3 +35,4 @@ Di notte, fuori dalla casa, [[Nybo]] ha percepito per la prima volta la vibrazio
 - [[02. Saga dei Pos Ronda#Capitolo XII — La gabbia|Saga dei Pos Ronda, cap. XII]]
 - [[02. Saga dei Pos Ronda#Capitolo XIII — La vibrazione della terra|Saga dei Pos Ronda, cap. XIII]]
 - [[02. Saga dei Pos Ronda#Capitolo XIV — Il dirupo|Saga dei Pos Ronda, cap. XIV]]
+- [[02. Saga dei Pos Ronda#Capitolo XXII — Il telone|Saga dei Pos Ronda, cap. XXII]]

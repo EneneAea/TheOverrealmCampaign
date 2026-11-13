@@ -6,7 +6,7 @@ tags:
 
 Un vecchio [[Arcanista|arcanista]] dalle sembianze canine, amico d'infanzia di [[Ulrich]], ormai defunto. [[Shae'Kirr]] lo ricorda come «il professore».
 
-Dall'alto del cielo di [[Lowbath]], dove era rimasto sospeso come lo [[Shae'Kirr|Spettro]], Shae'Kirr aveva visto Archimbold e Ulrich andare a scuola, crescere e invecchiare: per lui era passato qualche minuto, per il resto del mondo circa cinquant'anni. Ricorda anche il giorno in cui i due, ormai anziani, furono accompagnati via da tre ragazzi: [[Shopi]], [[Daniel]] e [[Kay Ay]].
+Dall'alto del cielo di [[Lowbath]], dove era rimasto sospeso come lo Spettro, Shae'Kirr aveva visto Archimbold e Ulrich andare a scuola, crescere e invecchiare: per lui era passato qualche minuto, per il resto del mondo circa cinquant'anni. Ricorda anche il giorno in cui i due, ormai anziani, furono accompagnati via da tre ragazzi: [[Shopi]], [[Daniel]] e [[Kay Ay]].
 
 Secondo il racconto di Ulrich, Archimbold aveva fatto scoperte che considerava straordinarie, ma a cui nessuno voleva credere. Proprio quando Ulrich aveva cominciato a prenderlo sul serio, la sua mente iniziò a sgretolarsi: memoria e intelletto lo abbandonarono a poco a poco, finché non gli rimasero che gli istinti più elementari di un cane, come abbaiare ai passanti.
 
@@ -18,11 +18,9 @@ Secondo il racconto di Ulrich, Archimbold aveva fatto scoperte che considerava s
 ## Nei ricordi
 Oltre il muro d'[[Ametista|ametista]] della biblioteca della [[Villa del Signor Cervo|villa]], Nybo e Shae'Kirr videro in un ricordo di [[Moone]] un vecchio canide dal pelo a chiazze grigiastre, appoggiato a un bastone, con una zampa sollevata, vestito come l'Archimbold della pseudosfera ma più vecchio e ricurvo. [[Lissy]], la madre di [[Kumbo Yag|Kumbo]], lo chiamava «professore» e gli aveva chiesto una spiegazione per i poteri del figlio neonato. Lui le parlò della barriera tra la percezione di sé e quella del mondo, che nei neonati non si è ancora formata, le diede un libro degli incantesimi d'[[Ossidiana|ossidiana]] e disse di dover tornare a [[Morthar]] per delle faccende. Sulla soglia si voltò verso i protagonisti: li vedeva. «Alla fine, dunque, siete arrivati. Mi dispiace, però. Più di questo non posso fare.»
 
-Nelle proiezioni mnemoniche in cui finì il [[Signorino Alce]], a Morthar, «tecnicamente», un Archimbold giovane lo accolse: «A quanto pare il mio piano è riuscito». Era lui il [[Signor Levriero]]: ammise che quel nome non gli era mai piaciuto, anche se l'aveva usato per mezza giornata. Accanto a lui c'era un canide dal pelo dorato che chiamò [[Ulrich]].
+Nelle proiezioni mnemoniche in cui finì il [[Signorino Alce]], a Morthar, «tecnicamente», un Archimbold giovane lo accolse: «A quanto pare il mio piano è riuscito». Era lui il [[Signor Levriero]], l'autore del diario trovato nella villa: ammise che quel nome non gli era mai piaciuto, anche se l'aveva usato per mezza giornata. Accanto a lui c'era un canide dal pelo dorato che chiamò Ulrich.
 
 Per capire l'[[Ametista Rosa|ametista rosa]], il gruppo pensa di tornare a Morthar e chiedere direttamente a lui, attraverso la sfera; ma nessuno sa come accenderla.
-
-%% DA VERIFICARE: nel diario del [[Signor Levriero]] (Foresta grigia) l'autore si chiede se insegnasse e dice di aver studiato le pseudo-strutture: il gruppo sospetta che possa trattarsi di Archimbold, ma in gioco non è mai stato detto. %%
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo IV — La città dei gettoni|Saga di Morthar, cap. IV]]

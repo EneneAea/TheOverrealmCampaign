@@ -54,6 +54,7 @@ Il giorno dopo, il sette di [[Shul]], un dolore lancinante esplose nella testa d
 - [[03. Saga della Foresta grigia#Capitolo II — Signor Falco, Signor Cornacchia|Saga della Foresta grigia, cap. II]]
 - [[03. Saga della Foresta grigia#Capitolo IV — Le regole della casa|Saga della Foresta grigia, cap. IV]]
 - [[03. Saga della Foresta grigia#Capitolo VI — La cena che non ci fu|Saga della Foresta grigia, cap. VI]]
+- [[03. Saga della Foresta grigia#Capitolo VII — Di nuovo lunedì|Saga della Foresta grigia, cap. VII]]
 - [[03. Saga della Foresta grigia#Capitolo IX — Il diario del Levriero|Saga della Foresta grigia, cap. IX]]
 - [[03. Saga della Foresta grigia#Capitolo XI — Il terzo pranzo|Saga della Foresta grigia, cap. XI]]
 - [[03. Saga della Foresta grigia#Capitolo XIII — La biblioteca|Saga della Foresta grigia, cap. XIII]]

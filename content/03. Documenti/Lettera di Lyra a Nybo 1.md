@@ -2,7 +2,7 @@
 tags:
   - documento
 ---
-Una lettera che [[Lyra]] consegnò a [[Nybo]] come avvertimento di qualcosa che stava per accadere. Una delle prime interazione tra i due.
+Una lettera che [[Lyra]] consegnò a [[Nybo]] come avvertimento di qualcosa che stava per accadere. Una delle prime interazioni tra i due.
 
 Il testo di questa lettera aveva qualche forma di interazione con il [[Flusso Arcanocosmico|flusso]] che gli ha permesso di cambiare dopo un po’ di tempo.
 
@@ -21,3 +21,8 @@ Dopo esser cambiato, il testo è diventato questo:
 > *Stai tranquillo.*
 > 
 > *Lyra :)*
+
+## Compare in
+- [[01. Saga di Morthar#Capitolo V — Pseudosfera|Saga di Morthar, cap. V]]
+- [[01. Saga di Morthar#Capitolo IX — La Capra Canta|Saga di Morthar, cap. IX]]
+- [[01. Saga di Morthar#Capitolo X — Il peso del sospetto|Saga di Morthar, cap. X]]

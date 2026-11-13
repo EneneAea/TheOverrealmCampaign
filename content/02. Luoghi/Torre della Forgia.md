@@ -24,4 +24,4 @@ Nella torre il gruppo ha trovato tre spadoni di ferro, tre spade lunghe, una man
 - [[02. Saga dei Pos Ronda#Capitolo XVI — Khalid|Saga dei Pos Ronda, cap. XVI]]
 - [[02. Saga dei Pos Ronda#Capitolo XXII — Il telone|Saga dei Pos Ronda, cap. XXII]]
 - [[02. Saga dei Pos Ronda#Capitolo XXIII — La forgia e l'ossidiana|Saga dei Pos Ronda, cap. XXIII]]
-- [[03. Saga della Foresta grigia|Saga della Foresta grigia]]
+- [[03. Saga della Foresta grigia|Saga della Foresta grigia, introduzione]]

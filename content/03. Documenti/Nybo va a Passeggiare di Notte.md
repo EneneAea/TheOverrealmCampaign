@@ -13,3 +13,7 @@ Un messaggio lasciato da [[Nybo]] agli occhi di [[Shae'Kirr]].
 
 # Immagine
 ![[NyboMessageDrawing.jpeg]]
+
+## Compare in
+- [[01. Saga di Morthar#Interludio — Una passeggiata nella notte|Saga di Morthar, interludio]]
+- [[01. Saga di Morthar#Capitolo V — Pseudosfera|Saga di Morthar, cap. V]]

@@ -13,3 +13,4 @@ Nel suo stomaco una pozza di acido sale di continuo, sciogliendo tutto ciò che 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo X — Sotto la villa|Saga della Foresta grigia, cap. X]]
 - [[03. Saga della Foresta grigia#Capitolo XI — Il terzo pranzo|Saga della Foresta grigia, cap. XI]]
+- [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]

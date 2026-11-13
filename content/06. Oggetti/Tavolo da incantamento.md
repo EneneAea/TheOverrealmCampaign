@@ -20,3 +20,4 @@ Si trova nella villa del [[Signor Cervo]].
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo IX — Il diario del Levriero|Saga della Foresta grigia, cap. IX]]
+- [[03. Saga della Foresta grigia#Capitolo XIV — Lissy|Saga della Foresta grigia, cap. XIV]]

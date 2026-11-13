@@ -18,5 +18,6 @@ Dopo la morte di Archimbold lo conservava [[Ulrich]], che lo affidò a [[Shae'Ki
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo XI — Tre mesi e una porta sfondata|Saga di Morthar, cap. XI]]
+- [[02. Saga dei Pos Ronda#Capitolo V — L'ultima mattina alla fattoria|Saga dei Pos Ronda, cap. V]]
 - [[02. Saga dei Pos Ronda#Capitolo XX — Tre giorni a Massimo Confine|Saga dei Pos Ronda, cap. XX]]
 - [[02. Saga dei Pos Ronda#Capitolo XXI — L'ultima mattina|Saga dei Pos Ronda, cap. XXI]]

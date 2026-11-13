@@ -3,7 +3,6 @@ tags:
   - personaggio
   - organizzazione
 ---
-
 Un'organizzazione di esploratori e costruttori, riconoscibile dal colore arancione e dal suo stemma: una mazza intrecciata con un arco, lo stesso inciso sullo scudo di [[Shae'Kirr]]. I suoi membri si riconoscono con un fischio di richiamo, e costruiscono con una tipica architettura di travi di legno finemente rifinite.
 
 Furono i Pos Ronda ad affidare a Shae'Kirr la sua prima missione, dandogli lo scudo e della [[Farina d'ossa|farina d'ossa]] da portare a [[Morthar]] per aiutare i raccolti. Proprio quello stemma convinse [[Kumbo Yag|Kumbo]], a [[Moone]], a fidarsi del gruppo.
@@ -14,9 +13,9 @@ I Pos Ronda avevano mandato una spedizione di tre squadre, una quindicina di per
 A [[Massimo Confine]] i Pos Ronda vogliono ricostruire il villaggio, rimettere in funzione la [[Torre del Cuoio]] e la [[Torre della Forgia]] (che il gruppo ha liberato per loro) e costruire un [[Portale|portale]] nella piazzetta, per cui manca l'[[Ossidiana|ossidiana]]. Non conoscevano né l'uso dell'anguria e della farina d'ossa per le pozioni, né l'[[Alambicco|alambicco]].
 
 ## Membri conosciuti
-- [[Karim]], che crea un nuovo posto di ronda al [[Bosco Albume]].
-- [[Khalid]], a Massimo Confine, con il suo gatto [[Samir]].
-- [[Amir]], morto nella palude.
+- Karim, che crea un nuovo posto di ronda al [[Bosco Albume]].
+- Khalid, a Massimo Confine, con il suo gatto [[Samir]].
+- Amir, morto nella palude.
 - [[Rami]], la cui mazza è nelle mani di Shae'Kirr.
 - [[Ahmed]], amico di Shae'Kirr.
 

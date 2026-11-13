@@ -23,7 +23,7 @@ Il laghetto e la torre isolata che precedono l'imbocco del passo.
 
 ---
 
-# Compare in
+## Compare in
 - [[01. Saga di Morthar#Capitolo I — Due figure presso il laghetto|Saga di Morthar, cap. I]]
 - [[01. Saga di Morthar#Capitolo III — Il Passo Canturiano|Saga di Morthar, cap. III]]
 - [[02. Saga dei Pos Ronda#Capitolo XIV — Il dirupo|Saga dei Pos Ronda, cap. XIV]]

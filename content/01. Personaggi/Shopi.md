@@ -10,7 +10,9 @@ Nella valigetta di [[Archimbold]] il gruppo ha trovato una [[Lettera di Shopi 1|
 
 [[Shae'Kirr]] ricorda di averlo visto, ancora ragazzo, insieme a [[Daniel]] e [[Kay Ay]], mentre accompagnava via gli anziani [[Ulrich]] e Archimbold, ventisette anni prima.
 
-[[Lyra]] lavora direttamente per lui, ed è forse l'emissaria di cui si fida di più: indaga per suo conto sulle manomissioni nei registri degli altri emissari, e con lui ha analizzato l'[[Ametista Rosa]].
+[[Lyra]] lavora direttamente per lui, ed è forse l'emissaria di cui si fida di più: indaga per suo conto sulle manomissioni nei registri degli altri emissari, e, secondo la sua nota, con lui ha analizzato l'[[Ametista Rosa]].
+
+%% DA VERIFICARE: il furto e l'analisi dell'ametista rosa non sono raccontati nelle Saghe. %%
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo IV — La città dei gettoni|Saga di Morthar, cap. IV]]

@@ -18,7 +18,7 @@ Il potere di [[Nybo]]: facendo vibrare il proprio corpo, il [[Kenoptero]] genera
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo III — Il Passo Canturiano|Saga di Morthar, cap. III]]
-- [[01. Saga di Morthar#Interludio — Una passeggiata nella notte|Saga di Morthar, Interludio]]
+- [[01. Saga di Morthar#Interludio — Una passeggiata nella notte|Saga di Morthar, interludio]]
 - [[01. Saga di Morthar#Capitolo VI — La cava viola|Saga di Morthar, cap. VI]]
 - [[01. Saga di Morthar#Capitolo VIII — Il cuore della cava|Saga di Morthar, cap. VIII]]
 - [[01. Saga di Morthar#Capitolo XI — Tre mesi e una porta sfondata|Saga di Morthar, cap. XI]]

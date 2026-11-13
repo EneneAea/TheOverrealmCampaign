@@ -13,6 +13,7 @@ Nel teatro del [[Signor Volpe]], i suoi tentacoli spuntarono da una grata nel pa
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo II — Signor Falco, Signor Cornacchia|Saga della Foresta grigia, cap. II]]
 - [[03. Saga della Foresta grigia#Capitolo III — Il tronco che sapeva di prosciutto|Saga della Foresta grigia, cap. III]]
+- [[03. Saga della Foresta grigia#Capitolo V — Il Signor Falco è scivolato|Saga della Foresta grigia, cap. V]]
 - [[03. Saga della Foresta grigia#Capitolo VI — La cena che non ci fu|Saga della Foresta grigia, cap. VI]]
 - [[03. Saga della Foresta grigia#Capitolo VII — Di nuovo lunedì|Saga della Foresta grigia, cap. VII]]
 - [[03. Saga della Foresta grigia#Capitolo XV — La ruota della fortuna|Saga della Foresta grigia, cap. XV]]

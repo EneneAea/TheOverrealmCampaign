@@ -28,3 +28,6 @@ Una lettera trovata all’interno della torre prima del [[Passo Canturiano]].
 > 
 > Car. Ass. Giacobbe PATERNOSTER
 > anno 46
+
+## Compare in
+- [[01. Saga di Morthar#Capitolo III — Il Passo Canturiano|Saga di Morthar, cap. III]]

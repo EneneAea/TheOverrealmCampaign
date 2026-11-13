@@ -8,7 +8,7 @@ Il giardiniere della [[Villa del Signor Cervo|villa]] nel cuore della [[Foresta 
 
 Quando [[Shae'Kirr]] pronunciò il nome di [[Kumbo Yag|Kumbo]], il Lupo lo fissò a lungo dalla finestra. In giardino raccontò agli ospiti come il [[Signor Orso]] fosse diventato un tappeto, e stava per dire qualcosa sulla [[Signora Capra]] quando il Cervo si avvicinò troppo. A tavola mangia in silenzio, soffrendo. Nella camera del totem distrutto, Shae'Kirr ha lasciato una sua statua di pongo.
 
-Nel teatro del [[Signor Volpe]] ricomparve, evocato dalla ruota della fortuna, con il suo randello da giardiniere. In quella casa soffriva di emorroidi, e [[Nybo]] mirò proprio lì. Curato più volte dalla [[Signora Capra]], fu spinto dal [[Signorino Alce]] nelle fiamme della sfera infuocata che bruciò il Cinghiale; dopo essersi ripreso quattro volte, cadde nell'[[Oscurità|oscurità]] di Nybo e non si rialzò più.
+Nel teatro del [[Signor Volpe]] ricomparve, evocato dalla ruota della fortuna, con il suo randello da giardiniere. In quella casa soffriva di emorroidi, e [[Nybo]] mirò proprio lì. Curato più volte dalla Signora Capra, fu spinto dal [[Signorino Alce]] nelle fiamme della sfera infuocata che bruciò il Cinghiale; dopo essersi ripreso quattro volte, cadde nell'[[Oscurità|oscurità]] di Nybo e non si rialzò più.
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo II — Signor Falco, Signor Cornacchia|Saga della Foresta grigia, cap. II]]

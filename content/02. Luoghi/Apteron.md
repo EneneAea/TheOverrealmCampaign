@@ -10,7 +10,7 @@ In un accampamento poco distante dalle rovine Nybo trovò il nome di [[Morthar]]
 
 Quand'era piccolo, suo padre gli raccontava degli strumenti che si suonavano ad Apteron, tra cui la lira; e di uno strumento a tasti, il pianoforte, usato quasi soltanto dai nobili dell'[[Impero di Ushio]].
 
-%% DA VERIFICARE: nella Saga della Foresta grigia il nome è trascritto "Atheron" dalla registrazione; dal contesto (gli strumenti di cui parlava il padre di Nybo) sembra lo stesso luogo di "Apteron", il villaggio di Nybo citato negli appunti della sessione del 1° settembre. %%
+Nelle registrazioni il nome compare anche come "Atheron"; negli appunti della sessione 21 la lingua di Nybo è chiamata "apteriano".
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo II — Le rovine di Moone|Saga di Morthar, cap. II]]

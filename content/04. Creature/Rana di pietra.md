@@ -23,5 +23,7 @@ Al centro di una piazzola nella Foresta grigia.
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo I — L'altra riva|Saga della Foresta grigia, cap. I]]
+- [[03. Saga della Foresta grigia#Capitolo V — Il Signor Falco è scivolato|Saga della Foresta grigia, cap. V]]
 - [[03. Saga della Foresta grigia#Capitolo VIII — Il Totem della Forma|Saga della Foresta grigia, cap. VIII]]
+- [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]

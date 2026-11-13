@@ -2,17 +2,17 @@
 tags:
   - luogo
 ---
-La città che, essendo un obiettivo comune, ha permesso di avvicinare i nostri tre protagonisti.
+La città verso cui erano diretti, ciascuno per le proprie ragioni, tutti e tre i protagonisti: un obiettivo comune che li ha fatti avvicinare.
 
-Usa un'economia chiusa, in cui la valuta esterna viene usata solamente sotto forma di spaccio in cambio dei [[Gettoni di Morthar|gettoni del luogo]], principalmente tramite l'aiuto del macellaio, [[Stranamore]].
+Ha un'economia chiusa: la valuta esterna non si può spendere, e va prima cambiata nei [[Gettoni di Morthar|gettoni del luogo]], per lo più tramite il macellaio [[Stranamore]].
 
-Durante la nostra avventura abbiamo trovato degli [[Emissari delle Shopilands|emissari]] che sembra abbiano un'interesse nel prendere il controllo di questa città, con lo scopo di portarla ad un livello di sviluppo maggiore, come quello che c'è nel loro [[Shopilands|paese di provenienza]].
+In città i protagonisti hanno incontrato degli [[Emissari delle Shopilands|emissari]] interessati a prenderne il controllo, per portarla a un livello di sviluppo maggiore, come quello del loro [[Shopilands|paese di provenienza]].
 
 ---
 
 # Punti di Interesse
 ## Zona Commerciale
-La prima zona che abbiamo raggiunto passando per il [[Passo Canturiano]].
+La prima zona che i protagonisti hanno raggiunto, arrivando dal [[Passo Canturiano]].
 
 Contiene diversi negozi, tra cui:
 - Osteria “La Capra Canta” di Rosa Smith
@@ -27,9 +27,9 @@ All'osteria “La Capra Canta”, gestita da [[Rosa Smith]], i cittadini hanno f
 ---
 
 ## Rotonda
-Lo snodo alla quale si collegano tutte le altre zone.
+Lo snodo al quale si collegano tutte le altre zone.
 
-Al centro vi una sorta di isoletta con uno strano arco di vetro violaceo, ma sembra rotto. Da alcuni punti di quel vetro sembra anche sgorgare una sorta di liquido violaceo.
+Al centro c'è una sorta di isoletta con uno strano arco di vetro violaceo, che sembra rotto. Da alcuni punti del vetro sembra sgorgare un liquido violaceo.
 
 %% DA VERIFICARE: nella Saga la struttura è descritta come una cornice d'[[Ossidiana|ossidiana]] spezzata in più punti, da cui colano lacrime viola; per forma e materiale potrebbe essere un [[Portale|portale]] rotto, ma in gioco nessuno lo ha detto. %%
 
@@ -38,16 +38,16 @@ Al centro vi una sorta di isoletta con uno strano arco di vetro violaceo, ma sem
 ---
 
 ## Zona Residenziale
-La zona in cui sono concentrate tutte le abitazioni dei cittadini mortharini.
+La zona in cui si concentrano le abitazioni dei mortharini.
 
-Qua vi abita [[Anthony]], vi abitava [[Ulrich]] e vi si erano stazionati i tre [[Emissari delle Shopilands|emissari delle Shopilands]] venuti a Morthar.
+Qui abita [[Anthony]], qui abitava [[Ulrich]] e qui alloggiavano i tre [[Emissari delle Shopilands|emissari delle Shopilands]] venuti a Morthar.
 
 ![[MortharResidentialZone_Map.jpeg]]
 
 ---
 
 ## Ex Fabbrica di Mortai
-Una vecchia fabbrica di Mortai, adesso usata come coltivazione.
+Una vecchia fabbrica di mortai, oggi usata per le coltivazioni.
 
 Secondo [[Stranamore]], la fabbrica è chiusa da circa ventiquattro anni. Ne restano tre grandi capannoni industriali: nel più grande, sorvegliato da un custode che dorme su un soppalco, si coltivano zucche; nel secondo ci sono fornaci e verdure; nel terzo un campo di grano che non cresceva come avrebbe dovuto. Durante la sua [[01. Saga di Morthar#Interludio — Una passeggiata nella notte|passeggiata notturna]], [[Nybo]] ha scoperto sotto il primo capannone una galleria nascosta, illuminata da lanterne: i mortai che vi erano custoditi erano stati portati via anni prima. Nel terreno del terzo capannone ha notato due polveri, una rossa e una viola, che si respingevano a vicenda.
 
@@ -99,11 +99,12 @@ Nell'[[Oasi del cratere|oasi del cratere]], Shae'Kirr e [[Kumbo Yag|Kumbo]] ne h
 
 ---
 
-# Compare in
+## Compare in
 - [[01. Saga di Morthar#Capitolo I — Due figure presso il laghetto|Saga di Morthar, cap. I]]
 - [[01. Saga di Morthar#Capitolo II — Le rovine di Moone|Saga di Morthar, cap. II]]
+- [[01. Saga di Morthar#Capitolo III — Il Passo Canturiano|Saga di Morthar, cap. III]]
 - [[01. Saga di Morthar#Capitolo IV — La città dei gettoni|Saga di Morthar, cap. IV]]
-- [[01. Saga di Morthar#Interludio — Una passeggiata nella notte|Saga di Morthar, Interludio]]
+- [[01. Saga di Morthar#Interludio — Una passeggiata nella notte|Saga di Morthar, interludio]]
 - [[01. Saga di Morthar#Capitolo V — Pseudosfera|Saga di Morthar, cap. V]]
 - [[01. Saga di Morthar#Capitolo VI — La cava viola|Saga di Morthar, cap. VI]]
 - [[01. Saga di Morthar#Capitolo VII — I volti del passato|Saga di Morthar, cap. VII]]
@@ -112,8 +113,12 @@ Nell'[[Oasi del cratere|oasi del cratere]], Shae'Kirr e [[Kumbo Yag|Kumbo]] ne h
 - [[01. Saga di Morthar#Capitolo X — Il peso del sospetto|Saga di Morthar, cap. X]]
 - [[01. Saga di Morthar#Capitolo XI — Tre mesi e una porta sfondata|Saga di Morthar, cap. XI]]
 - [[01. Saga di Morthar#Capitolo XII — L'assalto a Morthar|Saga di Morthar, cap. XII]]
+- [[02. Saga dei Pos Ronda#Capitolo XV — Samir|Saga dei Pos Ronda, cap. XV]]
 - [[02. Saga dei Pos Ronda#Capitolo XXI — L'ultima mattina|Saga dei Pos Ronda, cap. XXI]]
+- [[03. Saga della Foresta grigia#Capitolo VII — Di nuovo lunedì|Saga della Foresta grigia, cap. VII]]
 - [[03. Saga della Foresta grigia#Capitolo XIV — Lissy|Saga della Foresta grigia, cap. XIV]]
 - [[03. Saga della Foresta grigia#Interludio — Proiezioni mnemoniche|Saga della Foresta grigia, interludio]]
 - [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
+- [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
+- [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
 - [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]

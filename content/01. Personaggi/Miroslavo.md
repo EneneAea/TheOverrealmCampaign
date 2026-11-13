@@ -8,7 +8,7 @@ L'ex capovillaggio di [[Morthar]]. Abitava in una casa avvolta da un'oscurità i
 
 Era in attrito con il fabbro [[Anthony]], a cui aveva smesso di fornire ferro dalla [[Morthar#Cava|cava]] perché aveva permesso agli [[Emissari delle Shopilands|emissari]] di entrare in città. Per anni era riuscito a tenere nascosta la scomparsa dei mortai dalla vecchia fabbrica.
 
-Dopo la festa alla "La Capra Canta" fece rapire [[Shae'Kirr]], Nybo e [[Kumbo Yag|Kumbo]] da uomini con maschere antigas e un [[Gas Sedativo|gas sedativo]]. Nella sua casa li accusò di essere [[Kenoptero|kenopteri]] (Shae'Kirr compreso, di cui non conosceva nemmeno la razza), responsabili di aver riaperto la fossa sotto la fabbrica, e li minacciò con un attizzatoio rovente. Fu l'arrivo degli emissari a fermarlo.
+Dopo la festa all'osteria "La Capra Canta" fece rapire [[Shae'Kirr]], Nybo e [[Kumbo Yag|Kumbo]] da uomini con maschere antigas e un [[Gas Sedativo|gas sedativo]]. Nella sua casa li accusò di essere [[Kenoptero|kenopteri]] (Shae'Kirr compreso, di cui non conosceva nemmeno la razza), responsabili di aver riaperto la fossa sotto la fabbrica, e li minacciò con un attizzatoio rovente. Fu l'arrivo degli emissari a fermarlo.
 
 Shae'Kirr lo trascinò fuori e lo costrinse a difendere le proprie azioni davanti agli abitanti: alla fine del confronto Miroslavo fu destituito e condotto in prigione, non prima che Anthony lo raggiungesse per colpirlo. In casa sua Kumbo ha poi trovato un [[Anello d'oro|anello d'oro]] in cui scorre una quantità infinitesimale di flusso.
 

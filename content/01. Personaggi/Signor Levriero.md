@@ -12,14 +12,14 @@ Nella stanza accanto al diario, una pagina strappata dal libro del [[Tavolo da i
 
 Lo squarcio nel muro d'[[Ametista|ametista]] in cima all'aula della biblioteca era opera sua: aperto apposta perché chi veniva dopo potesse spaccare il resto.
 
-Nelle proiezioni mnemoniche in cui finì il [[Signorino Alce]] dopo il crollo della villa, il Levriero gli apparve giovane, a [[Morthar]], e si rivelò: era [[Archimbold]]. «A quanto pare il mio piano è riuscito.» Quel nome, disse, non gli era mai piaciuto, anche se l'aveva usato per mezza giornata.
+Nelle proiezioni mnemoniche in cui finì il Signorino Alce dopo il crollo della villa, il Levriero gli apparve giovane, a [[Morthar]], e si rivelò: era [[Archimbold]]. «A quanto pare il mio piano è riuscito.» Quel nome, disse, non gli era mai piaciuto, anche se l'aveva usato per mezza giornata.
 
-%% DA VERIFICARE: l'identità del Levriero (un insegnante esperto di pseudo-strutture: forse [[Archimbold]]?) e se la pagina sia firmata da lui o rivolta a lui. %%
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo II — Signor Falco, Signor Cornacchia|Saga della Foresta grigia, cap. II]]
 - [[03. Saga della Foresta grigia#Capitolo III — Il tronco che sapeva di prosciutto|Saga della Foresta grigia, cap. III]]
 - [[03. Saga della Foresta grigia#Capitolo IV — Le regole della casa|Saga della Foresta grigia, cap. IV]]
+- [[03. Saga della Foresta grigia#Capitolo V — Il Signor Falco è scivolato|Saga della Foresta grigia, cap. V]]
 - [[03. Saga della Foresta grigia#Capitolo VII — Di nuovo lunedì|Saga della Foresta grigia, cap. VII]]
 - [[03. Saga della Foresta grigia#Capitolo IX — Il diario del Levriero|Saga della Foresta grigia, cap. IX]]
 - [[03. Saga della Foresta grigia#Capitolo XI — Il terzo pranzo|Saga della Foresta grigia, cap. XI]]
