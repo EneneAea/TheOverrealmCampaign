@@ -20,7 +20,7 @@ Palle di gelatina appiccicosa. Spalmata sulla pelle dà una sensazione orribile,
 Nella [[Morthar#Cava|cava di Morthar]] c'erano barili pieni di questa sostanza.
 
 ## Chi lo possiede:
-[[Shae'Kirr]] e [[Nybo]], che raccolsero le palle di slime nella palude. [[Kumbo Yag|Kumbo]] provò a usarne un po' per trasformare una borsa in un marsupio, senza successo.
+Shae'Kirr e Nybo, che raccolsero le palle di slime nella palude. [[Kumbo Yag|Kumbo]] provò a usarne un po' per trasformare una borsa in un marsupio, senza successo.
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo VI — La cava viola|Saga di Morthar, cap. VI]]

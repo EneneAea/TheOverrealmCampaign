@@ -14,7 +14,7 @@ Uno strumento composto da più pezzi, che si possono svitare e riavvitare. Al su
 Serve a preparare pozioni. [[Khalid]], che ci provò alcune ricette, notò che richiede materiali non facilmente reperibili. I [[Pos Ronda]] non ne conoscevano l'uso finché [[Shae'Kirr]] non glielo spiegò.
 
 ## Chi lo possiede:
-Dopo la morte di Archimbold lo conservava [[Ulrich]], che lo affidò a [[Shae'Kirr]] ricordando l'interesse che l'Aarakocra aveva mostrato per l'alchimia.
+Dopo la morte di Archimbold lo conservava [[Ulrich]], che lo affidò a Shae'Kirr ricordando l'interesse che l'Aarakocra aveva mostrato per l'alchimia.
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo XI — Tre mesi e una porta sfondata|Saga di Morthar, cap. XI]]

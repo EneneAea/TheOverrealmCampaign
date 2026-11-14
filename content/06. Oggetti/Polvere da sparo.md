@@ -16,7 +16,7 @@ Esplode. Nella villa del [[Signor Cervo]], [[Shae'Kirr]] la mescolò al volo con
 ## Chi lo possiede:
 - Nella [[Morthar#Cava|cava di Morthar]] ce n'erano diversi barili.
 - [[Kumbo Yag|Kumbo]] ne trovò tre manciate nei sacchetti della [[Strega|strega]] della palude.
-- [[Shae'Kirr]] ne portava con sé nella [[Foresta grigia]].
+- Shae'Kirr ne portava con sé nella [[Foresta grigia]].
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo VI — La cava viola|Saga di Morthar, cap. VI]]

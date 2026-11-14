@@ -14,7 +14,6 @@ Lo squarcio nel muro d'[[Ametista|ametista]] in cima all'aula della biblioteca e
 
 Nelle proiezioni mnemoniche in cui finì il Signorino Alce dopo il crollo della villa, il Levriero gli apparve giovane, a [[Morthar]], e si rivelò: era [[Archimbold]]. «A quanto pare il mio piano è riuscito.» Quel nome, disse, non gli era mai piaciuto, anche se l'aveva usato per mezza giornata.
 
-
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo II — Signor Falco, Signor Cornacchia|Saga della Foresta grigia, cap. II]]
 - [[03. Saga della Foresta grigia#Capitolo III — Il tronco che sapeva di prosciutto|Saga della Foresta grigia, cap. III]]

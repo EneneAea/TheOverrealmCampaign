@@ -6,6 +6,7 @@ tags:
 ---
 > [!info] Bozza generata dalla registrazione
 > Riassunto scritto a partire da *Sessione 19 - The Overrealm Campaign* (circa 6 ore e 47 minuti, la sessione più lunga finora). La registrazione si apre con «Sessione 19… il giorno 29 settembre 2026» e si chiude dopo la mezzanotte.
+>
 > Giocatori: Xavier (Master, [[Khalid]], [[Signor Cervo]] e gli abitanti della villa), Neneno Nenea ([[Nybo]]), Rrrrrrosbif ([[Shae'Kirr]]), MEGASOF ([[Kumbo Yag]] nella prima parte; dopo la scomparsa di Kumbo interpreta il [[Signorino Alce]]).
 
 # L'ultima mattina a Massimo Confine

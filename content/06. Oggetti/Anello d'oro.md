@@ -16,7 +16,7 @@ Indossandolo, Kumbo sentì scorrergli dentro, in cerchio, una corrente leggeriss
 %% DA VERIFICARE: il momento in cui Kumbo trova l'anello in casa di Miroslavo non è raccontato nelle Saghe. %%
 
 ## Chi lo possiede:
-[[Kumbo Yag]], che lo indossò prima della scalata alla [[Torre della Forgia]].
+Kumbo Yag, che lo indossò prima della scalata alla [[Torre della Forgia]].
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XXII — Il telone|Saga dei Pos Ronda, cap. XXII]]

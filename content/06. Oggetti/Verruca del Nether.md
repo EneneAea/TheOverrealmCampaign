@@ -18,7 +18,7 @@ Si usano nelle pozioni: la [[Pozione strana|pozione strana]] della [[Strega|stre
 Sembrano capaci di crescere da sole: nello zaino di Shae'Kirr, recuperato nella villa del [[Signor Cervo]], ne era spuntata una in più durante il giorno perduto nella [[Foresta grigia]].
 
 ## Chi lo possiede:
-- [[Shae'Kirr]].
+- Shae'Kirr.
 - [[Kumbo Yag|Kumbo]] ne trovò tre nei sacchetti della strega della palude.
 
 ## Compare in

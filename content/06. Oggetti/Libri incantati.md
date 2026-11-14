@@ -17,7 +17,7 @@ Ogni libro porta un incanto. Nella villa del [[Signor Cervo]] Shae'Kirr li ha «
 %% DA VERIFICARE: in gioco Shae'Kirr dichiara di aver «impiantato» Ripristino e Passo anfibio, ma non è chiaro su quale oggetto o in che modo. %%
 
 ## Chi lo possiede:
-[[Shae'Kirr]].
+Shae'Kirr.
 
 # Protezione 1
 Lasciato, insieme ad *Anatema 1* e a *Protezione Proiettili 1*, dalla creatura dai volti del passato sconfitta nella [[Morthar#Cava|cava di Morthar]]. Il suo effetto non è stato descritto.

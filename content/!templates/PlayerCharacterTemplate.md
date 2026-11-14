@@ -4,6 +4,7 @@ tags:
 ---
 ## Informazioni Generali:
 - Nome:
+- Data di nascita:
 - Età:
 - Peso: 
 - Altezza:
@@ -11,6 +12,11 @@ tags:
 - Classe:
 - Sottoclasse:
 - Sesso:
-- Pisnelo: a cm (riposo) | b cm (sveglio)
+- Player:
 
-## Aspetto:
+## Descrizione:
+
+%%
+Note del tavolo (nascoste):
+- Pisnelo: a cm (riposo) | b cm (sveglio)
+%%

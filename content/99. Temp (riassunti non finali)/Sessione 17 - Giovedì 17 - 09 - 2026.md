@@ -6,6 +6,7 @@ tags:
 ---
 > [!info] Bozza generata dalla registrazione
 > Riassunto scritto a partire da *Sessione 17 - The Overrealm Campaign* (circa 2 ore e 30 minuti). La registrazione si chiude durante l'interrogatorio della strega, nella sua casa sulla palude.
+>
 > Giocatori: Xavier (Master), Neneno Nenea ([[Nybo]]), MEGASOF ([[Kumbo Yag]]), Rrrrrrosbif ([[Shae'Kirr]]).
 
 # Il fischio nella nebbia

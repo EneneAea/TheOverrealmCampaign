@@ -6,6 +6,7 @@ tags:
 ---
 > [!info] Bozza generata dalla registrazione
 > Riassunto scritto a partire da *Sessione 18 - The Overrealm Campaign* (circa 5 ore e 48 minuti). La registrazione si apre con «Oggi è il 18 settembre 2026» e si chiude poco dopo la mezzanotte, alla fine del terzo giorno a [[Massimo Confine]].
+>
 > Giocatori: Xavier (Master, [[Khalid]]), Neneno Nenea ([[Nybo]]), MEGASOF ([[Kumbo Yag]]), Rrrrrrosbif ([[Shae'Kirr]]).
 
 # La notte nella casa della strega

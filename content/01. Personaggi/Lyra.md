@@ -16,7 +16,7 @@ In seguito ha avuto un rapporto intimo con [[Nybo]], a cui ha anche «sottratto�
 Artist: Gabriele Xavier Zoppi
 
 ## Nella storia
-Nybo la vide per la prima volta durante la sua passeggiata notturna a Morthar: dalla finestra della casa degli emissari lo guardò con disgusto e chiuse le imposte, scambiandolo probabilmente per un guardone. La mattina dopo mostrò al gruppo uno strano fiore viola, cresciuto davanti a casa sua, identico a quelli che circondano la tomba di [[Archimbold]].
+Nybo la vide per la prima volta durante la sua passeggiata notturna a Morthar: dalla finestra della casa degli emissari lo guardò con disgusto e chiuse le imposte, scambiandolo probabilmente per un guardone. La mattina dopo incontrò Shae'Kirr e Kumbo mentre tornavano verso la zona residenziale: mostrò loro uno strano fiore viola, cresciuto davanti a casa sua, identico a quelli che circondano la tomba di [[Archimbold]], e consegnò loro la [[Lettera di Shopi 1|lettera di Re Shopi]].
 
 Comunica con Nybo attraverso lettere incantate, il cui vero testo appare solo nelle condizioni giuste. La [[Lettera di Lyra a Nybo 1|prima]], uno scioglilingua in apparenza, lo avvertiva di collaborare qualunque cosa gli chiedessero: poco dopo i tre furono rapiti dal [[Miroslavo|capovillaggio]], e furono proprio gli emissari a liberarli. Nella [[Lettera di Lyra a Nybo 2|seconda]] gli rivelò di lavorare per il Re e di indagare sulle manomissioni nei registri degli altri emissari; Nybo riuscì a nasconderne il contenuto a [[Lucius]] allontanandosi dall'Ametista Rosa, che disturbava l'incantesimo.
 

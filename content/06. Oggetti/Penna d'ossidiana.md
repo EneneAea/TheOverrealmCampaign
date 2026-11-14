@@ -21,7 +21,7 @@ Fuori dalla villa, Nybo la mostrò a Kumbo, che non ne sapeva nulla. Guardandola
 %% DA VERIFICARE: il legame tra la penna e il libro d'ossidiana di Lissy. %%
 
 ## Chi lo possiede:
-[[Nybo]].
+Nybo.
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo XII — La lista degli ospiti|Saga della Foresta grigia, cap. XII]]

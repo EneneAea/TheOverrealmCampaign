@@ -22,7 +22,7 @@ Grosso, verde, luminoso, di una forma strana.
 Shae'Kirr non trova divertente quel gioco: è a quella creatura e ai suoi occhi che deve il suo incontro più vicino con la morte. A Kumbo, l'effetto ricordò quello di [[Lyra]]. Nybo, invece, ci ha preso gusto («Mi voglio rilassare così!»), e prima della scalata dell'[[Albero gigante|albero gigante]] chiese a Kumbo di puntarglielo in faccia per partire calmo.
 
 ## Chi lo possiede:
-[[Kumbo Yag|Kumbo]].
+Kumbo.
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XVII — La Torre del Cuoio|Saga dei Pos Ronda, cap. XVII]]

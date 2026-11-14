@@ -6,9 +6,9 @@ Villaggio natale di [[Kumbo Yag]], nonché luogo in cui i tre protagonisti si so
 
 Il villaggio è abbandonato; al suo interno il gruppo ha trovato dei [[Non-Morto|non-morti]] e uno [[Scheletro|scheletro]], e li ha eliminati.
 
-Non è stato abbandonato all'improvviso. In una delle case [[Nybo]] ha trovato una [[Moone_Doc1#Testo|lettera]]: da qualche tempo le coltivazioni del villaggio crescevano male, i raccolti avevano un sapore amaro ed erano quasi impossibili da digerire, e le scorte, anche razionate, sarebbero bastate forse per un paio di mesi. Lo stesso male che, poco dopo, il gruppo avrebbe ritrovato nei campi di [[Morthar]]. Nella stessa casa Nybo ha trovato anche un machete e alcuni rotoli di pelle.
+Non è stato abbandonato all'improvviso. In una delle case Nybo ha trovato una [[Moone_Doc1#Testo|lettera]]: da qualche tempo le coltivazioni del villaggio crescevano male, i raccolti avevano un sapore amaro ed erano quasi impossibili da digerire, e le scorte, anche razionate, sarebbero bastate forse per un paio di mesi. Lo stesso male che, poco dopo, il gruppo avrebbe ritrovato nei campi di [[Morthar]]. Nella stessa casa Nybo ha trovato anche un machete e alcuni rotoli di pelle.
 
-È lì che [[Kumbo Yag|Kumbo]], in forma di [[Ragno|ragno]], è piombato su Nybo, prima che i tre si riconoscessero e decidessero di viaggiare insieme. Nel villaggio c'è ancora la casa in cui Kumbo è cresciuto.
+È lì che Kumbo, in forma di [[Ragno|ragno]], è piombato su Nybo, prima che i tre si riconoscessero e decidessero di viaggiare insieme. Nel villaggio c'è ancora la casa in cui Kumbo è cresciuto.
 
 # Mappa
 ![[Moone_Map.jpeg]]

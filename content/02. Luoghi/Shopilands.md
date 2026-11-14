@@ -9,7 +9,7 @@ Un regno governato da [[Shopi|Re Shopi]], che si definisce "ausiliario del Popol
 ---
 
 # Cosa sappiamo
-- La [[Lettera di Shopi 1|lettera del Re]] trovata nella valigetta di [[Archimbold]] è datata *Anno Ventisei*.
+- La [[Lettera di Shopi 1|lettera del Re]] consegnata al gruppo da Lyra è datata *Anno Ventisei*.
 - Nelle Shopilands si trova l'[[Accademia delle Arti Arcanocosmiche di Emenadiele]], dove ha studiato Lyra, esperta nell'uso del [[Flusso Arcanocosmico|flusso arcanocosmico]]. Per l'annessione di Morthar, il Re chiedeva di fondarne una sede secondaria in città, oltre a un'ambasciata shopilandese e a una rete ferroviaria collegata alle rotte del Regno.
 - Grazie alla trattativa condotta da [[Shae'Kirr]], gli emissari hanno concesso a Morthar tre mesi di tempo prima di una decisione definitiva sull'annessione.
 - Non tutti, a Morthar, vedono di buon occhio gli emissari: un villico del [[Passo Canturiano]] ne dava la colpa di ogni male.

@@ -18,7 +18,7 @@ Può diventare qualunque cosa, anche oggetti lunghi decine di metri. Nella villa
 - una statua del [[Signor Lupo]], lasciata nella villa.
 
 ## Chi lo possiede:
-[[Shae'Kirr]].
+Shae'Kirr.
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo VIII — Il Totem della Forma|Saga della Foresta grigia, cap. VIII]]

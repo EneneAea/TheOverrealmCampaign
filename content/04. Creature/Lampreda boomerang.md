@@ -17,7 +17,7 @@ Blu, a forma di boomerang, con mille denti aguzzi.
 È debole, ma durissima a morire. Fuori dall'acqua sopravvive per un po'.
 
 ## Luoghi in cui si può trovare:
-Nel lago dell'[[Oasi del cratere|oasi del cratere]].
+Nel lago dell'oasi del cratere.
 
 # Incontri
 - [[Nybo]] ne pescò una e provò a lanciarla come si lanciavano i boomerang al suo villaggio. Volò dritta, lontanissimo, e non tornò. «Eppure al mio villaggio tornavano». [[Shae'Kirr]], più tardi, la ritrovò morta fuori dall'acqua, le scavò una piccola tomba e tornò alla tenda triste.

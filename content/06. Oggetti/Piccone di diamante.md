@@ -16,7 +16,7 @@ Nybo lo usa per arrampicarsi: con il suo aiuto superò l'ultimo tratto della sca
 %% DA VERIFICARE: l'origine del piccone non è raccontata nelle Saghe; l'attribuzione a Nybo viene dalla trascrizione della sessione 19. %%
 
 ## Chi lo possiede:
-[[Nybo]].
+Nybo.
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XXII — Il telone|Saga dei Pos Ronda, cap. XXII]]

@@ -20,7 +20,7 @@ Dopo il crollo della villa, nella Foresta grigia, il gruppo ne ha trovato uno qu
 %% DA VERIFICARE: il legame tra questo totem e quelli alla cintura del predone non è esplicitato in gioco. %%
 
 ## Chi lo possiede:
-[[Shae'Kirr]].
+Shae'Kirr.
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo I — L'altra riva|Saga della Foresta grigia, cap. I]]

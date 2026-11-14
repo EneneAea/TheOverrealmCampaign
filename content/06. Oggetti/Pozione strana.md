@@ -17,7 +17,7 @@ Non ha effetti di per sé, ma è la base di altre pozioni: unita a un [[Occhio d
 Shae'Kirr la prepara mettendo nell'acqua dei "funghi strani" rossi. Quella della [[Strega|strega]] della palude conteneva invece delle [[Verruca del Nether|verruche del Nether]].
 
 ## Chi lo possiede:
-La [[Strega|strega]] della palude ne aveva una sulla scrivania; [[Shae'Kirr]] sa come prepararla.
+La strega della palude ne aveva una sulla scrivania; Shae'Kirr sa come prepararla.
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XI — La strega|Saga dei Pos Ronda, cap. XI]]

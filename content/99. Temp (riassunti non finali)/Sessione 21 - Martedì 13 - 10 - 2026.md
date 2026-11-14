@@ -6,6 +6,7 @@ tags:
 ---
 > [!info] Bozza generata dalla registrazione
 > Riassunto scritto a partire da *Sessione 21 - The Overrealm Campaign* (circa 6 ore e 17 minuti, pause comprese). La registrazione si apre con «Oggi è il 13 ottobre 2026»: una sessione a sorpresa, il giorno dopo il compleanno del Master. Secondo il Master, la prima metà è il finale, già preparato, della sessione precedente, che era stata interrotta.
+>
 > Giocatori: Xavier (Master, gli abitanti della villa, il [[Signor Volpe]], [[Archimbold]]), Neneno Nenea ([[Nybo]]), Rrrrrrosbif ([[Shae'Kirr]]), MEGASOF (il [[Signorino Alce]] fino al crollo della villa, poi di nuovo [[Kumbo Yag|Kumbo]]).
 
 > [!abstract] Dove eravamo
@@ -203,7 +204,7 @@ Il Signorino Alce restò lì, nei ricordi, dove le pseudosfere si erano toccate.
 
 «Cinque minuti! Sono sacri, i cinque minuti!»
 
-Mentre Kumbo si svegliava, i disegni cominciarono a svanire dalla sua pelle. Quando Nybo parlò, nessuno lo capì: nella villa aveva parlato per tutto il tempo nella lingua di [[Apteron]], e tutti lo capivano; adesso no.
+Mentre Kumbo si svegliava, i disegni cominciarono a svanire dalla sua pelle. Quando Nybo parlò, nessuno lo capì: nella villa aveva parlato per tutto il tempo in apathiano, la lingua di [[Apteron]], e tutti lo capivano; adesso no.
 
 ## Il predone e la scatola
 

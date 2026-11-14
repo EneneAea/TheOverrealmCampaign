@@ -8,6 +8,7 @@ tags:
 
 > [!info] Bozza generata dalla registrazione
 > Riassunto scritto a partire da *Sessione 22 - The Overrealm Campaign* (circa 5 ore e 33 minuti). Nella registrazione la data non viene mai detta: la sessione è successiva alla 21 (13/10/2026) e precedente al 12/11/2026. A fine serata il tavolo si dà appuntamento per la mattina dopo.
+>
 > Giocatori: Xavier (Master), Neneno Nenea ([[Nybo]]), Rrrrrrosbif ([[Shae'Kirr]]), MEGASOF ([[Kumbo Yag]]).
 
 > [!abstract] Dove eravamo
@@ -164,7 +165,7 @@ Shae'Kirr andò a cercare Nybo nel buio, ma vide solo dei tassi che scavavano. A
 
 «È sempre stata una rottura cercarti. Ma è il tuo punto di forza: ho visto pochi guerrieri nascondersi come te. Non so cosa ti sia successo, non ne abbiamo mai parlato molto. Ma hai sempre avuto degli alleati vicino, e siamo arrivati fin qui. Dividersi in un bosco non mi sembra la scelta migliore. Non vorrei perdere un compagno leale come te.»
 
-Gli confidò il suo piano: finito tutto questo, voleva ritrovare quello stronzo di [[Spiros]] e vedere se, anche staccandogli la testa, si poteva sapere da lui dov'era [[Apteron]], per ritrovare la casa di Nybo. «Io non mi dimentico le promesse che faccio. Però è un po' difficile parlare con uno spettro.»
+Gli confidò il suo piano: finito tutto questo, voleva ritrovare quello stronzo di [[Spiros]] e vedere se, anche staccandogli la testa, si poteva sapere da lui qualcosa su cosa fosse successo ad [[Apteron]], o almeno che fine avessero fatto i mortai rubati a [[Morthar]]. «Io non mi dimentico le promesse che faccio. Però è un po' difficile parlare con uno spettro.»
 
 Nybo era su un albero, come quando dormiva nella foresta. Scese, posò lo zaino, si spogliò ed entrò nel lago, a galleggiare come una stella sull'acqua nera. Poi qualcosa gli si attaccò al polpaccio con trentamila denti: un'altra lampreda boomerang. Urlò. La colpì finché non morì, ma quella restava attaccata; la strappò via con la forza e, in preda alla rabbia, la morse. Era gommosa e disgustosa.
 
@@ -220,7 +221,7 @@ Sul retro di una delle sue mappe piccole, disegnando minuscolo, Nybo cominciò a
 > - Durante la discussione sul blocco si nominano «il gatto» e [[Karim]] (Shae'Kirr chiama il gatto «Kirr»): non è chiaro a cosa si riferiscano.
 > - L'oggetto di metallo con un «flash di luce viola» che Shae'Kirr tira fuori cercando un contenitore per l'acqua (una zangola? un elmo?) e qualcosa sulla sua fronte, sotto l'elmo, a cui accenna il Master.
 > - Il polsino d'argento di Nybo, colpito dal raggio di luna durante il dialogo con Kumbo: il Master lo sottolinea, ma senza seguito.
-> - «Apatheia» detto da Shae'Kirr, inteso come [[Apteron]].
+> - Il piano di Shae'Kirr su Spiros riguarda la sorte di [[Apteron]] e dei mortai rubati a Morthar (precisazione dell'utente).
 > - I nomi del pesce («pesce Shopi», «Psari», «pesce ronda») sono giochi del tavolo; la «lampreda boomerang» e le «cornacchie» dell'albero non hanno un nome ufficiale.
 > - L'anno in corso: fuori gioco il Master dice «nono anno dopo la caduta dell'[[Impero di Ushio]]» (31 ottobre), ma non ne è sicuro.
 

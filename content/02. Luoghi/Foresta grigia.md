@@ -25,7 +25,7 @@ Secondo il [[Signorino Alce]]: mai entrare nel bosco di notte, e di giorno mai l
 ---
 
 # Dopo la villa
-Al crollo della villa, Nybo e Shae'Kirr si risvegliarono nel bosco di nuovo grigio, con [[Kumbo Yag|Kumbo]] e la [[Fatina|fatina]]. Davanti a un tronco giaceva il cadavere del [[Villico|villico]] dell'agguato, accanto a una [[Gabbia magnetica|gabbia magnetica]] e a una scatolina con il [[Totem d'oro alato|totem d'oro alato]]. La statua della rana era sparita dalla piazzola; al posto della villa c'era il loro vecchio accampamento. Per Shae'Kirr era il sette di [[Shul]].
+Al crollo della villa, Nybo e Shae'Kirr si risvegliarono nel bosco di nuovo grigio, con Kumbo e la fatina. Davanti a un tronco giaceva il cadavere del [[Villico|villico]] dell'agguato, accanto a una [[Gabbia magnetica|gabbia magnetica]] e a una scatolina con il [[Totem d'oro alato|totem d'oro alato]]. La statua della rana era sparita dalla piazzola; al posto della villa c'era il loro vecchio accampamento. Per Shae'Kirr era il sette di [[Shul]].
 
 Più avanti la foresta scende quasi al livello del mare, in una valle che risale così piano da non accorgersene. Fa più fresco, e intorno non si vedono animali. Lì la fatina lasciò il gruppo, con una [[Lettera di Ana|lettera]]. Oltre, in un cratere, si trova l'[[Oasi del cratere|oasi]] con il primo [[Albero gigante|albero gigante]], e cominciano le [[Terre aride|terre aride]].
 

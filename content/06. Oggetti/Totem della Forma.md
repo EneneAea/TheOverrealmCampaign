@@ -16,7 +16,7 @@ La sua raffigurazione era posata su un altare alto venti metri. [[Shae'Kirr]] la
 Insieme al [[Totem dell'Autorità]] e a un terzo totem, la sua distruzione indebolì il Signor Cervo, che al pranzo successivo apparve più basso, instabile e deriso dagli altri abitanti.
 
 ## Chi lo possiede:
-La villa del [[Signor Cervo]]. È stato distrutto.
+La villa del Signor Cervo. È stato distrutto.
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo VIII — Il Totem della Forma|Saga della Foresta grigia, cap. VIII]]

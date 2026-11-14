@@ -16,7 +16,7 @@ Un terzo totem si trovava sulla piattaforma più alta della grande sala sotterra
 %% DA VERIFICARE: il nome del terzo totem non è confermato in gioco (Nybo lo chiama «totem della caccia»). %%
 
 ## Chi lo possiede:
-La villa del [[Signor Cervo]]. È stato distrutto.
+La villa del Signor Cervo. È stato distrutto.
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo X — Sotto la villa|Saga della Foresta grigia, cap. X]]

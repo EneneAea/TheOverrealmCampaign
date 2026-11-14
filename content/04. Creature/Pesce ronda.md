@@ -18,7 +18,7 @@ Nella pancia ha una sacca simile a una vescica, che produce calore e lo disperde
 Da due metri di pesce, Shae'Kirr ricavò solo due fettone buone. Cotte da Nybo, non sapevano di pesce: avevano un profumo intensissimo e si scioglievano in bocca.
 
 ## Luoghi in cui si può trovare:
-Nel lago dell'[[Oasi del cratere|oasi del cratere]].
+Nel lago dell'oasi del cratere.
 
 %% DA VERIFICARE: il nome è un gioco di parole dei giocatori, non ufficiale; funzione della sacca calda. %%
 

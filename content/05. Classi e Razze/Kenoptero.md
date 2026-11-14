@@ -6,9 +6,14 @@ aliases:
   - Kenopteri
   - kenopteri
 ---
-Un popolo di uomini-corvo: figure erette e piumate, con il becco, ma senza ali. L'unico Kenoptero che i protagonisti conoscano è [[Nybo]], le cui piume sono di un nero così assoluto da non restituire alcun riflesso.
+> [!info] Nome
+> **Kenoptero** · in apathiano *κενόπτερος* · traslitterazione *kenópteros*
+>
+> Un composto di *κενός* (*kenós*, «vuoto») e *πτερόν* (*pterón*, «ala, piuma»): «dalle ali vuote», cioè senza ali. La parola non esiste nel greco antico, ma è formata secondo le sue regole, come *ἄπτερος* («senza ali»). Il primo elemento è lo stesso di *κενόν*, «il vuoto»: una coincidenza curiosa, visto che proprio il vuoto è ciò che Nybo percepisce attraverso la sua [[Oscurità|oscurità]].
 
-Del suo popolo si sa poco, e Nybo stesso si rende conto di saperne fin troppo poco. Il suo villaggio, [[Apteron]], è stato distrutto da colpi di mortaio, e da allora lui ha vissuto da solo per quasi sei anni. Quando la creatura della cava di [[Morthar]] ha preso le sembianze di suo padre [[Ezio]], lo ha accusato di essere «l'erede perfetto del nostro mortale silenzio»: *il silenzio, il peccato che ci ha ucciso*.
+Un popolo di uomini-corvo: figure erette e piumate, con il becco, ma senza ali. L'unico Kenoptero che i protagonisti conoscano è [[Nybo]], le cui piume sono di un nero così assoluto da non restituire alcun riflesso. Viene dalla regione di [[Apatheia]], dove si parla l'apathiano.
+
+Del suo popolo si sa poco, e Nybo stesso si rende conto di saperne fin troppo poco. Il suo villaggio, [[Apteron]], è stato distrutto da colpi di mortaio, e da allora lui ha vissuto da solo per quasi sei anni. Quando la creatura della cava di [[Morthar]] ha preso le sembianze di suo padre [[Ezio]], lo ha accusato di essere «l'erede perfetto del nostro mortale silenzio»: *il silenzio, il peccato che ci ha ucciso*. Un'accusa che risuona con il nome stesso della regione di Nybo, Apatheia, che in apathiano significa «assenza di passioni».
 
 ---
 

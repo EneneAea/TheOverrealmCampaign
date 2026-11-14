@@ -6,6 +6,7 @@ tags:
 ---
 > [!info] Bozza generata dalla registrazione
 > Riassunto scritto a partire da *Sessione 20 - The Overrealm Campaign* (circa 5 ore e 25 minuti). La registrazione si apre con «Sessione 20, giorno 30 settembre 2026» e la sessione si chiude alle 00:29.
+>
 > Giocatori: Xavier (Master, [[Signor Cervo]] e gli abitanti della villa), Neneno Nenea ([[Nybo]]), Rrrrrrosbif ([[Shae'Kirr]]), MEGASOF (in questa sessione interpreta il [[Signorino Alce]]).
 
 > [!abstract] Dove eravamo
@@ -117,9 +118,9 @@ Parlando del giardino, Alce spiegò che il Lupo era il giardiniere e il Levriero
 
 La terza stanza era distrutta. Restavano un camino, un pianoforte e una serie di altari di pietra attraversati da circuiti in cui scorreva un liquido verde. Brillava dello stesso verde che aveva ricomposto la statua all'ingresso. Oltre una breccia nel muro, un'isola fluttuava nel vuoto. Tutti gli altari erano vuoti, tranne due: su uno c'era la statuina di un vaso, davanti a un vaso in frantumi; sull'altro la statuina di un muro, davanti a un muro che sbarrava la strada.
 
-[[Nybo]] riconobbe il pianoforte. Glielo aveva descritto suo padre, quando da bambino gli chiedeva degli strumenti che si suonavano ad [[Apteron|Atheron]]: era uno strumento a tasti, usato quasi soltanto dai nobili dell'[[Impero di Ushio]]. Questo era marcio dentro e ammaccato fuori, come se qualcuno lo avesse preso a colpi; i tasti gracchiavano.
+[[Nybo]] riconobbe il pianoforte. Glielo aveva descritto suo padre, quando da bambino gli chiedeva degli strumenti che si suonavano ad [[Apteron]]: era uno strumento a tasti, usato quasi soltanto dai nobili dell'[[Impero di Ushio]]. Questo era marcio dentro e ammaccato fuori, come se qualcuno lo avesse preso a colpi; i tasti gracchiavano.
 
-[[Shae'Kirr]] toccò il vaso rotto e, in un contorno verde pieno di [[Sfere di esperienza|sfere di esperienza]], il vaso si ricompose. A Nybo tornò in mente la stessa luce che, nel sotterraneo del [[Lago di Lowbath|lago di Lowbath]], gli aveva impiantato ricordi non suoi. Shae'Kirr, invece, quelle sfere verdi le chiamava «Blob».
+[[Shae'Kirr]] toccò il vaso rotto e, in un contorno verde pieno di [[Sfere di esperienza|sfere di esperienza]], il vaso si ricompose. A Shae'Kirr tornò in mente la stessa luce che, nel sotterraneo del [[Lago di Lowbath|lago di Lowbath]], gli aveva impiantato ricordi non suoi. Lui, inoltre, quelle sfere verdi le chiamava «Blob».
 
 Bastava toccare un oggetto distrutto perché tornasse com'era raffigurato sul suo altare. Shae'Kirr tolse la statuina del muro: il muro smise di ricostruirsi, ma era spesso forse dieci metri e il piccone non bastava. Dentro il vaso ricomposto c'era la statuina di una credenza; nella credenza, ricostruita a sua volta, un'altra figurina. Nybo ricostruì così il ponte e attraversò il nero più totale fino all'isola, dove trovò una cesta e un mappamondo dal mondo sfocatissimo. Nella cesta c'era la figurina di una porta. La posò sull'altare del muro, Shae'Kirr toccò il muro, e il muro si sgretolò ricomponendosi in una porta.
 
@@ -151,6 +152,7 @@ Sotto un tappetino della camera c'era una lettera:
 
 > [!quote] Lettera della Volpe
 > *Cervo, te lo confesso una volta per tutte. Ebbene, è tutto vero. In quel chiassoso evento, tra grotteschi figuri e incontri insopportabili, anch'io ho avuto la fortuna di trovare compagna. Ella è di infinita delizia. Dovresti vedere come salta. Ho intenzione di accoglierla in casa seduta stante. Erede lo sono anch'io e questo è il mio diritto.*
+>
 > *Volpe*
 
 Ad Alce tornò in mente un ricordo di quand'era piccolissimo: in casa c'era stata una coniglia bianca, la [[Signora Coniglio]], che stava con il Volpe. Che fine avesse fatto, non lo sapeva. «Come è sparito lui, sarà sparita anche lei.» Uno sgabello rotto era stato scagliato sul letto, e come il pianoforte anche gli altri mobili sembravano lanciati e spaccati: lì dentro qualcuno si era picchiato. Nybo staccò le corde del pianoforte («una volta suonavo») e le portò con sé.
@@ -308,7 +310,7 @@ Alce sospirò. «Lo sai che mi hai fatto fare tutto questo discorso, ma mi avevi
 > - I nomi delle stanze della villa usati dal Master si capiscono male: la stanza con la finestra rotta sembra del [[Signor Lupo]] (per l'elmo da lupo); la stanza col tavolo da incantamento è descritta come «la cabina del Mario».
 > - Il nome del terzo totem: Enea lo chiama «totem della caccia», il Master non lo conferma.
 > - La statua che si ricomponeva all'arrivo è chiamata «la rana».
-> - «Lago di Lowbath» e «caverna di Spiros» sono trascritti a orecchio. Anche «Atheron» e «Impero di Ushio» (la patria del padre di Nybo e l'impero dei nobili che suonavano il pianoforte).
+> - «Lago di Lowbath» e «caverna di Spiros» sono trascritti a orecchio. Anche «Impero di Ushio» (l'impero dei nobili che suonavano il pianoforte).
 > - Le pagine del diario di Shae'Kirr lette da Alce: il nome del Pos Ronda («Zebe»/[[Ahmed]]) e di Uri sono incerti.
 > - Nel bosco Alce nomina come figure affettuose anche un «Leprino» (Signor Lepre?), non meglio identificato.
 > - La pagina del libro sul tavolo da incantamento («Vi ho spianato la strada, signor Levriero») potrebbe essere firmata dal Levriero oppure rivolta a lui.

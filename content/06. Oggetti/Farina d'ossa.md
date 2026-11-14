@@ -16,7 +16,7 @@ Sparsa su un seme appena piantato, lo fa crescere davanti agli occhi di chi guar
 %% DA VERIFICARE: nella Saga di Morthar (cap. II) è proprio dai Pos Ronda che Shae'Kirr dice di aver ricevuto la farina d'ossa, mentre nella Saga dei Pos Ronda (cap. XX) i Pos Ronda non ne conoscono il metodo: forse lo ignorava soltanto Khalid. %%
 
 ## Chi lo possiede:
-[[Shae'Kirr]].
+Shae'Kirr.
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo II — Le rovine di Moone|Saga di Morthar, cap. II]]

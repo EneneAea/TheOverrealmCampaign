@@ -13,7 +13,7 @@ Fuori dal cratere la terra è secca e spoglia, nient'altro che roccia, e all'imp
 
 # Punti di Interesse
 ## L'albero
-Le radici che sbucano dal terreno sono più grandi delle case di [[Morthar]], e il tronco è largo quasi il doppio della [[Torre del Cuoio]]. La chioma copre d'ombra quasi tutta l'oasi. Sulle foglie giganti si è accumulata, chissà da quanto, una polverina grigia che il vento fa cadere: è cenere. Vedi [[Albero gigante]].
+Le radici che sbucano dal terreno sono più grandi delle case di [[Morthar]], e il tronco è largo quasi il doppio della [[Torre del Cuoio]]. La chioma copre d'ombra quasi tutta l'oasi. Sulle foglie giganti si è accumulata, chissà da quanto, una polverina grigia che il vento fa cadere: è cenere. Vedi Albero gigante.
 
 ## Il lago
 Il fondo è argilloso. L'acqua va bollita prima di berla. Nel lago vivono [[Anguilla elettrica|anguille elettriche]], il [[Pesce ronda|pesce ronda]] e le [[Lampreda boomerang|lamprede boomerang]].

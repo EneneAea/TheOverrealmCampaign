@@ -17,7 +17,7 @@ Da non confondere con il [[Signor Cavallo]], il custode della villa nella [[Fore
 Il gruppo ne ha incontrati soltanto nei pressi di [[Massimo Confine]], ai margini dell'[[Impero di Ushio]].
 
 # Il cavallo bianco
-Un grosso cavallo bianco è passato due volte, nelle ultime settimane, verso le terre oltre il fiume di [[Massimo Confine]]. È stato lui a distruggere il vecchio ponte imperiale del confine, di cui non resta nulla. [[Khalid]] lo ha raccontato al gruppo, e Shae'Kirr si è ricordato che anche [[Karim]] gli aveva parlato di un cavallo bianco diretto da quella parte. Non era il cavallo morto nella [[Torre del Cuoio]].
+Un grosso cavallo bianco è passato due volte, nelle ultime settimane, verso le terre oltre il fiume di Massimo Confine. È stato lui a distruggere il vecchio ponte imperiale del confine, di cui non resta nulla. [[Khalid]] lo ha raccontato al gruppo, e Shae'Kirr si è ricordato che anche [[Karim]] gli aveva parlato di un cavallo bianco diretto da quella parte. Non era il cavallo morto nella [[Torre del Cuoio]].
 
 # Incontri
 - Davanti al portone della Torre del Cuoio c'erano impronte fresche di cavallo. Appena entrati, un cavallo squarciato a metà è caduto dall'alto: lo aveva ucciso la creatura alata che si annidava nella torre. %% DA VERIFICARE: dalla registrazione sembra che fosse un cavallo che il gruppo stava cercando («la missione l'abbiamo fatta»); l'origine di questa ricerca non è chiara. %%

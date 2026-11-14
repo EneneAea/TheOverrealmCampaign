@@ -16,7 +16,7 @@ Nella stanza in cui si trova, la materia stessa si scioglie in un flusso viola c
 Il libro è come incollato al tavolo. Quando il [[Signorino Alce]] provò a strapparlo, ne volò via soltanto una pagina, scritta nell'alfabeto di Shae'Kirr: *Vi ho spianato la strada. Signor Levriero.* (vedi [[Diario del Signor Levriero]]).
 
 ## Chi lo possiede:
-Si trova nella villa del [[Signor Cervo]].
+Si trova nella villa del Signor Cervo.
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo IX — Il diario del Levriero|Saga della Foresta grigia, cap. IX]]

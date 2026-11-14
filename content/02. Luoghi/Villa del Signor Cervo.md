@@ -12,7 +12,7 @@ Dentro la villa il tempo non scorre: tutti i calendari segnano *lunedì 1*, senz
 ---
 
 # Gli abitanti
-Animali dal comportamento umano, ognuno con un ruolo nella casa: il [[Signor Cervo]], padrone di casa; il nipote [[Signorino Alce]], senza testa; la domestica [[Signora Capra]]; il giardiniere [[Signor Lupo]]; il guardiano del giardino [[Signor Levriero]], sparito la mattina dell'arrivo degli ospiti; il cantiniere [[Signor Cinghiale]]; il cuoco [[Signor Calamaro]]; il [[Signor Orso]], un tempo idraulico, ora tappeto; il custode [[Signor Cavallo]], tagliato a metà; il [[Signor Geco]] e il [[Signor Serpente]]. Il [[Signor Volpe]], un tempo molto legato al Cervo, è stato cacciato di casa, e di lui non si parla.
+Animali dal comportamento umano, ognuno con un ruolo nella casa: il Signor Cervo, padrone di casa; il nipote [[Signorino Alce]], senza testa; la domestica [[Signora Capra]]; il giardiniere [[Signor Lupo]]; il guardiano del giardino [[Signor Levriero]], sparito la mattina dell'arrivo degli ospiti; il cantiniere [[Signor Cinghiale]]; il cuoco [[Signor Calamaro]]; il [[Signor Orso]], un tempo idraulico, ora tappeto; il custode [[Signor Cavallo]], tagliato a metà; il [[Signor Geco]] e il [[Signor Serpente]]. Il [[Signor Volpe]], un tempo molto legato al Cervo, è stato cacciato di casa, e di lui non si parla.
 
 Gli ospiti vengono chiamati con nomi d'uccello: Shae'Kirr è il "Signor Falco", [[Nybo]] il "Signor Cornacchia". Col tempo, i nomi si impongono anche nella loro mente. Soltanto il nome di Kumbo arriva intatto.
 
@@ -58,16 +58,16 @@ Ogni totem distrutto da Shae'Kirr ha scosso l'intera villa, e il Signor Cervo ne
 ---
 
 # Oltre la biblioteca
-La chiave trovata nell'impianto sotto la villa apre il portone della biblioteca. La prima sala è una grande zona di lettura, deserta, con libri che non si lasciano prendere (una fascia viola avvolge chi ci prova) e un tavolino con un incavo a forma di libro e la parola *Autorità*. A ogni altare corrisponde un libro: posandovi un [[Libri incantati|libro incantato]], un fascio viola ne trova sugli scaffali una copia spenta. Seguono una sala più raccolta con l'altare della *Caccia* e, oltre una porta che si apre con la chiave della camera del [[Signor Volpe]], un'aula universitaria a gradoni, con la cattedra del professore in basso e l'altare della *Forma*. In cima all'aula, un muro di [[Ametista|ametista]] cristallizzata era attraversato da uno squarcio fresco, aperto dal [[Signor Levriero]] perché chi veniva dopo potesse spaccare il resto. Lo spaccò l'ascia di Shae'Kirr.
+La chiave trovata nell'impianto sotto la villa apre il portone della biblioteca. La prima sala è una grande zona di lettura, deserta, con libri che non si lasciano prendere (una fascia viola avvolge chi ci prova) e un tavolino con un incavo a forma di libro e la parola *Autorità*. A ogni altare corrisponde un libro: posandovi un [[Libri incantati|libro incantato]], un fascio viola ne trova sugli scaffali una copia spenta. Seguono una sala più raccolta con l'altare della *Caccia* e, oltre una porta che si apre con la chiave della camera del Signor Volpe, un'aula universitaria a gradoni, con la cattedra del professore in basso e l'altare della *Forma*. In cima all'aula, un muro di ametista cristallizzata era attraversato da uno squarcio fresco, aperto dal Signor Levriero perché chi veniva dopo potesse spaccare il resto. Lo spaccò l'ascia di Shae'Kirr.
 
-Oltre il muro si apriva un ricordo: [[Moone]] com'era un tempo, viva, e la casa di [[Kumbo Yag|Kumbo]] con sua madre [[Lissy]] e il vecchio professore. Poi un secondo anfiteatro, un teatro con poltrone e tappezzerie viola e una ruota della fortuna, dove il Signor Volpe mise in scena la storia di Kumbo. Sul palco, sotto una cupola d'ametista, c'erano Kumbo e la [[Fatina|fatina]].
+Oltre il muro si apriva un ricordo: [[Moone]] com'era un tempo, viva, e la casa di Kumbo con sua madre [[Lissy]] e il vecchio professore. Poi un secondo anfiteatro, un teatro con poltrone e tappezzerie viola e una ruota della fortuna, dove il Signor Volpe mise in scena la storia di Kumbo. Sul palco, sotto una cupola d'ametista, c'erano Kumbo e la [[Fatina|fatina]].
 
-Anche la camera del [[Signorino Alce]] custodiva qualcosa: una libreria di libri senza titolo che raccontano per immagini i ricordi di Kumbo. La camera del [[Signor Cervo]] odorava di funghi senza nome, e sul tavolo c'erano la *Lista ospiti* e la [[Penna d'ossidiana|penna d'ossidiana]].
+Anche la camera del Signorino Alce custodiva qualcosa: una libreria di libri senza titolo che raccontano per immagini i ricordi di Kumbo. La camera del Signor Cervo odorava di funghi senza nome, e sul tavolo c'erano la *Lista ospiti* e la [[Penna d'ossidiana|penna d'ossidiana]].
 
 ---
 
 # Il crollo
-Quando Shae'Kirr e Nybo spaccarono insieme la cupola, l'intero teatro cominciò a tremare come se un terremoto lo sradicasse dalle fondamenta. Tutto si sgretolava, le poltrone, le pareti, persino le loro mani, e la pseudo-struttura crollò su se stessa, portandosi via il Signorino Alce. I due si risvegliarono nella [[Foresta grigia]], di nuovo senza colori, accanto a Kumbo e alla fatina. Nel punto in cui avrebbe dovuto sorgere la villa trovarono soltanto il loro vecchio accampamento, con la tenda di Shae'Kirr ancora montata.
+Quando Shae'Kirr e Nybo spaccarono insieme la cupola, l'intero teatro cominciò a tremare come se un terremoto lo sradicasse dalle fondamenta. Tutto si sgretolava, le poltrone, le pareti, persino le loro mani, e la pseudo-struttura crollò su se stessa, portandosi via il Signorino Alce. I due si risvegliarono nella Foresta grigia, di nuovo senza colori, accanto a Kumbo e alla fatina. Nel punto in cui avrebbe dovuto sorgere la villa trovarono soltanto il loro vecchio accampamento, con la tenda di Shae'Kirr ancora montata.
 
 %% DA VERIFICARE: la "fonte blindata" che la struttura protegge e il "ragazzino" che gli abitanti devono proteggere non sono stati identificati. %%
 

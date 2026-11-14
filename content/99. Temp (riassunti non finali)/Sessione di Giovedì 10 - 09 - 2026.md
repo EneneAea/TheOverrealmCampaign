@@ -6,6 +6,7 @@ tags:
 ---
 > [!info] Bozza generata dalla registrazione
 > Riassunto scritto a partire da *Registrazione standard 20* e *Registrazione standard 21* (circa 3 ore e 45 minuti in tutto). La sessione si è interrotta verso mezzanotte, a combattimento non ancora concluso.
+>
 > Giocatori: Xavier (Master, [[Karim]]), Neneno Nenea ([[Nybo]]), MEGASOF ([[Kumbo Yag]]), Rrrrrrosbif ([[Shae'Kirr]]).
 
 # Ultima mattina alla fattoria di Karim

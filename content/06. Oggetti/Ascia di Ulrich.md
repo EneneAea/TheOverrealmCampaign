@@ -22,7 +22,7 @@ Ulrich morì durante l'assalto a [[Morthar]]. Fu la sua proiezione, nella [[Pseu
 %% La scena non è ancora raccontata nella Saga di Morthar: fa parte della fase della pseudosfera, da scrivere. %%
 
 ## Chi lo possiede:
-[[Shae'Kirr]].
+Shae'Kirr.
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo IX — L'ascia di Ulrich|Saga dei Pos Ronda, cap. IX]]

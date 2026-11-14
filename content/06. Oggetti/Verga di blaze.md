@@ -15,7 +15,7 @@ Una verga color fiamma.
 Emana calore, eppure chi la tocca non si brucia. [[Khalid]], che la scoprì smontando l'alambicco, ne rimase sbalordito.
 
 ## Chi lo possiede:
-[[Shae'Kirr]], dentro il suo alambicco.
+Shae'Kirr, dentro il suo alambicco.
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XXI — L'ultima mattina|Saga dei Pos Ronda, cap. XXI]]

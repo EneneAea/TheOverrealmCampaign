@@ -26,7 +26,7 @@ Una lettera trovata all’interno della torre prima del [[Passo Canturiano]].
 > 
 > ---
 > 
-> Car. Ass. Giacobbe PATERNOSTER
+> Car. Ass. Giacobbe PATERNOSTER  
 > anno 46
 
 ## Compare in

@@ -4,7 +4,7 @@ tags:
 ---
 Un personaggio che il gruppo ha incontrato in una parte del viaggio non ancora raccontata, e di cui non serba un buon ricordo. Alla «caverna di Spiros» i protagonisti hanno visto un materiale magnetico: lo stesso del cubo che il predone trascinava con una catena nella [[Foresta grigia]].
 
-Nella Foresta grigia, accanto al cadavere del [[Villico|villico]] dell'agguato, il gruppo ha trovato una [[Gabbia magnetica|gabbia]] dello stesso materiale; [[Kumbo Yag|Kumbo]] ricorda che nella caverna, davanti a una gabbia identica, aveva visto un ragnetto comparire dal nulla, come una copia di quello che c'era dentro. Shae'Kirr ha promesso a Nybo di ritrovare «quello stronzo di Spiros», per vedere se, anche staccandogli la testa, possa dire dove si trova [[Apteron]].
+Nella Foresta grigia, accanto al cadavere del [[Villico|villico]] dell'agguato, il gruppo ha trovato una [[Gabbia magnetica|gabbia]] dello stesso materiale; [[Kumbo Yag|Kumbo]] ricorda che nella caverna, davanti a una gabbia identica, aveva visto un ragnetto comparire dal nulla, come una copia di quello che c'era dentro. Shae'Kirr ha promesso a Nybo di ritrovare «quello stronzo di Spiros», per vedere se, anche staccandogli la testa, possa dire qualcosa su cosa sia successo ad [[Apteron]], o almeno che fine abbiano fatto i mortai rubati a [[Morthar]].
 
 %% DA VERIFICARE: chi sia Spiros e la storia della sua caverna (nome trascritto a orecchio). È probabilmente la stessa «caverna di Spears» in cui [[Nybo]] aveva già sentito l'odore pungente della pozione rossa della [[Strega|strega]]. Al tavolo viene nominato anche un suo amico, «Yannis». %%
 

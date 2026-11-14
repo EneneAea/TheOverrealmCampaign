@@ -15,7 +15,7 @@ Qualcosa di nero, simile a un occhio, chiuso in un barattolo di zucchero: è un 
 Secondo la strega, serve a preparare le [[Pozione di dolore|pozioni di dolore]]: basta unirlo a una [[Pozione strana|pozione strana]] oppure a una pozione di veleno. Può anche trasformare una [[Pozione di guarigione|pozione di cura]] nel suo esatto contrario.
 
 ## Chi lo possiede:
-Apparteneva alla [[Strega|strega]] della palude.
+Apparteneva alla strega della palude.
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XI — La strega|Saga dei Pos Ronda, cap. XI]]

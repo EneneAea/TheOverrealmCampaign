@@ -19,7 +19,7 @@ Durante lo scontro sulla riva del laghetto, la strega lanciò contro [[Shae'Kirr
 %% DA VERIFICARE: non è detto esplicitamente che la boccetta lanciata contro Shae'Kirr fosse una pozione di dolore, né che il calderone la contenesse già al momento dell'arrivo. %%
 
 ## Chi lo possiede:
-[[Shae'Kirr]], che prima di lasciare la casa della strega riempì le sue boccette dal calderone.
+Shae'Kirr, che prima di lasciare la casa della strega riempì le sue boccette dal calderone.
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XI — La strega|Saga dei Pos Ronda, cap. XI]]

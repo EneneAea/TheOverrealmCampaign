@@ -17,7 +17,8 @@ Il ciondolo di Shae'Kirr è una grossa ametista legata al collo con una corda. I
 - **Risponde alla magia di Kumbo.** Quando il druido potenziò Shae'Kirr con la forza del toro, l'ametista si illuminò e gli occhi dell'Aarakocra divennero viola. Anche la luce del suo incantesimo di riparazione ha lo stesso colore.
 - **Effetto sugli [[Slime|slime]].** A contatto con l'ametista gli slime si gonfiano, diventano viola e possono esplodere. Shae'Kirr ne uccise uno infilandogli dentro un frammento.
 - **Effetto sulla vita.** Un frammento avvicinato ai fiori viola sulla tomba di [[Archimbold]] si dissolse in polvere, e le piante divennero rigogliose. Mescolata al gorgonzola, aiutò a riprendersi un uomo ridotto a una sorta di non-morto.
-- **Si difende.** Uno dei cristalli della cava, sollecitato dalla vibrazione di [[Nybo]], sparò un raggio. Kumbo capì in seguito che le ametiste viola non stavano attaccando il Kenoptero: si stavano difendendo dall'[[Ametista Rosa|ametista rosa]] al centro della cava.
+- **Si difende.** Uno dei cristalli della cava, sollecitato dalla vibrazione di [[Nybo]], sparò un raggio. Kumbo capì in seguito che le ametiste viola non stavano attaccando il Kenoptero: si stavano difendendo dall'[[Ametista Rosa|ametista rosa]] al centro della cava, e in quella modalità colpivano qualsiasi cosa come un corpo estraneo. Vicino all'ametista rosa, anche il ciondolo di Shae'Kirr si spense.
+- **Un capolavoro.** Secondo [[Archimbold]], l'ametista che Shae'Kirr porta al collo è un capolavoro di ingegneria arcanocosmica, di una densità ineccepibile.
 - **Teletrasporto.** Dopo la rimozione dell'ametista rosa, particelle viola avvolsero i tre e li portarono fuori dalla cava.
 
 Con la rimozione dell'ametista rosa, tutte le altre ametiste della cava scomparvero.
@@ -25,21 +26,21 @@ Con la rimozione dell'ametista rosa, tutte le altre ametiste della cava scomparv
 Quando Shae'Kirr morì nella villa del Signor Cervo, nella stanza restò soltanto la sua ametista, sospesa a mezz'aria, senza collana.
 
 ## Nella biblioteca della villa
-Quando la chiave aprì il portone della biblioteca, l'ametista si accese con un'intensità mai vista. Davanti al muro d'ametista cristallizzata, il ciondolo e l'[[Ascia di Ulrich|ascia]] di Shae'Kirr si illuminarono insieme, come se si riconoscessero, e un solo colpo spaccò il muro. Davanti alla cupola che racchiudeva [[Kumbo Yag|Kumbo]], brillava come non aveva mai brillato.
+Quando la chiave aprì il portone della biblioteca, l'ametista si accese con un'intensità mai vista. Davanti al muro d'ametista cristallizzata, il ciondolo e l'[[Ascia di Ulrich|ascia]] di Shae'Kirr si illuminarono insieme, come se si riconoscessero, e un solo colpo spaccò il muro. Davanti alla cupola che racchiudeva Kumbo, brillava come non aveva mai brillato.
 
 ## Lo scudo
 Nella villa l'ametista prese a incresparsi come la superficie di una goccia d'acqua quando il [[Signorino Alce]] sparava le sue deflagrazioni, come già era successo nel [[Bosco Albume]] con gli incantesimi di Kumbo. Nel teatro del [[Signor Volpe]], un attimo prima che una deflagrazione lo colpisse, il tempo rallentò e Shae'Kirr capì: il cristallo lo stava preparando da tempo a qualcosa che rispondeva soltanto alla volontà di un [[Aarakocra]] (Obbligo, Diritto, Volontà). L'ametista si sollevò dal suo petto, si mise sulla traiettoria e assorbì tutto il colpo; a lui arrivò soltanto un leggero calore. Lo fece tre volte, scaldandosi fino a fumare e a diventare quasi rovente.
 
 ## La crisi del sette di Shul
-Il giorno dopo, il sette di [[Shul]], un dolore lancinante esplose nella testa di Shae'Kirr e corse lungo le ali: le memorie conquistate in quei mesi si staccavano da lui, e l'ametista diventò rosa. Le piume caddero, il piumaggio si fece grigio come il [[Pongo|pongo]] e la sua materia sembrò trasformarsi in cartapesta. Nybo non riuscì a strappargli il ciondolo: era legato a lui. Poi l'ametista oscillò, lampeggiò e tornò viola; le ali si rigenerarono in un lampo violaceo e i ricordi tornarono. Dal cristallo saliva vapore, e l'armatura sotto di esso si era piegata per il calore. Secondo Kumbo, l'energia assorbita nel teatro era stata rilasciata contro Shae'Kirr; e un'[[Ametista Rosa|ametista rosa]] sarebbe un'ametista che ha assorbito una concentrazione maggiore di [[Flusso Arcanocosmico|flusso]]. Quando Shae'Kirr le chiese se potesse tornare rosa, l'ametista non rispose.
+Il giorno dopo, il sette di [[Shul]], un dolore lancinante esplose nella testa di Shae'Kirr e corse lungo le ali: le memorie conquistate in quei mesi si staccavano da lui, e l'ametista diventò rosa. Le piume caddero, il piumaggio si fece grigio come il [[Pongo|pongo]] e la sua materia sembrò trasformarsi in cartapesta. Nybo non riuscì a strappargli il ciondolo: era legato a lui. Poi l'ametista oscillò, lampeggiò e tornò viola; le ali si rigenerarono in un lampo violaceo e i ricordi tornarono. Dal cristallo saliva vapore, e l'armatura sotto di esso si era piegata per il calore. Secondo Kumbo, l'energia assorbita nel teatro era stata rilasciata contro Shae'Kirr; e un'ametista rosa sarebbe un'ametista che ha assorbito una concentrazione maggiore di flusso. Quando Shae'Kirr le chiese se potesse tornare rosa, l'ametista non rispose.
 
 %% DA VERIFICARE: la nuova capacità (al tavolo «Airbag arcano») ha una parte del testo cifrata, che i personaggi non conoscono; il legame con la crisi «di cartapesta» è un'ipotesi di Kumbo. %%
 
 %% DA VERIFICARE: l'origine del ciondolo di Shae'Kirr non è raccontata nelle Saghe. %%
 
 ## Chi lo possiede:
-- [[Shae'Kirr]], che la porta al collo.
-- [[Nybo]] staccò un frammento dai cristalli all'ingresso della cava e lo consumò sulla tomba di Archimbold; un secondo frammento lo staccò dall'agglomerato con il piccone di Shae'Kirr.
+- Shae'Kirr, che la porta al collo.
+- Nybo staccò un frammento dai cristalli all'ingresso della cava e lo consumò sulla tomba di Archimbold; un secondo frammento lo staccò dall'agglomerato con il piccone di Shae'Kirr.
 
 ## Compare in
 - [[01. Saga di Morthar#Interludio — Una passeggiata nella notte|Saga di Morthar, interludio]]
