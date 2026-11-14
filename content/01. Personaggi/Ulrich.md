@@ -18,7 +18,12 @@ Nelle proiezioni mnemoniche in cui finì il [[Signorino Alce]], a Morthar, Archi
 
 %% DA VERIFICARE: non è chiaro se il canide dell'interludio sia davvero Ulrich da giovane. %%
 
-%% DA VERIFICARE: come l'ascia di Ulrich sia passata a Shae'Kirr e la sorte di Ulrich dopo l'assalto a Morthar (la nota di [[Morthar]] dice che «vi abitava»; nella Foresta grigia Shae'Kirr dice che le sue armi sono «di una persona a me defunta»). %%
+## La morte
+Ulrich morì durante l'assalto a [[Morthar]]. [[Nybo]] cercò di sorreggerlo perché non cadesse a terra svenuto, poco prima che si attivasse la [[Pseudosfera|pseudosfera]] di [[Archimbold]]. Mentre Archimbold parlava, comparve anche Ulrich: arrivava da un punto lontano da Nybo e non aveva più i segni della lotta. Era la sua proiezione. Shae'Kirr insistette perché fosse ricordato come un valoroso guerriero, perché i suoi ricordi non andassero perduti. È per questo che, più avanti, Shae'Kirr parla delle sue armi come di quelle «di una persona a me defunta».
+
+Fu proprio in quel dialogo, nella pseudosfera, che la proiezione di Ulrich disse a Shae'Kirr di tenere la sua [[Ascia di Ulrich|ascia]].
+
+%% La scena non è ancora raccontata nella saga: fa parte della fase della pseudosfera, da scrivere. %%
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo IV — La città dei gettoni|Saga di Morthar, cap. IV]]

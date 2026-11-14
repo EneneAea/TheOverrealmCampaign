@@ -17,7 +17,9 @@ Shae'Kirr la riparò premendo nove palline di slime attorno all'attacco: la gela
 
 Con quest'ascia Shae'Kirr fece a pezzi il [[Totem della Forma]] e il [[Totem dell'Autorità]] nella villa del [[Signor Cervo]].
 
-%% DA VERIFICARE: come e quando Ulrich abbia dato l'ascia a Shae'Kirr non è raccontato nelle Saghe. %%
+Ulrich morì durante l'assalto a [[Morthar]]. Fu la sua proiezione, nella [[Pseudosfera|pseudosfera]] di [[Archimbold]], a dire a Shae'Kirr di tenere l'ascia: per lui, quella che porta è l'arma di una persona defunta.
+
+%% La scena non è ancora raccontata nella Saga di Morthar: fa parte della fase della pseudosfera, da scrivere. %%
 
 ## Chi lo possiede:
 [[Shae'Kirr]].

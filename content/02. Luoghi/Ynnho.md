@@ -21,7 +21,7 @@ Da [[Massimo Confine]] si attraversa il fiume, ultimo confine dell'[[Impero di U
 - Nelle sue acque dolci vive il pesce [[Pesce Osvaldo|Osvaldo]], dalle proprietà psichiche; secondo gli appunti di Khalid, nella lingua di Ynnho si chiamerebbe *Yakunt Mastra*.
 - [[Kumbo Yag|Kumbo]] spera di trovare, là dove sono diretti, qualcuno che sappia dirgli se uno [[Non-Morto|zombie]] possa tornare umano.
 - Dal ramo dell'[[Albero gigante|albero gigante]] dell'[[Oasi del cratere|oasi del cratere]], Nybo ha visto il muro di Ynnho in fondo alle [[Terre aride|terre aride]], a sei-otto giorni di viaggio. A sinistra la catena è attraversata da una breccia dritta e precisa, come tagliata da un coltello chirurgico, che geograficamente non ha alcun senso. La nube scura è cenere: un nuvolone che si solleva dal terreno e, spinto dal vento, avanza da est coprendo la parte destra della catena.
-- Secondo la [[Lettera di Ana|lettera]] della fatina, una delle sue case si trova in un bosco prima di arrivare a Lobat, nella direzione di Ynnho.
+- Secondo la [[Lettera di Ana|lettera]] della fatina, una delle sue case si trova in un bosco prima di arrivare a [[Lowbath]], nella direzione di Ynnho.
 
 %% DA VERIFICARE: la catena avvolta dalla foschia che Shae'Kirr vede con l'occhio del falco dalla fattoria di Karim (Saga dei Pos Ronda, cap. V) è probabilmente Ynnho, ma il nome non si capisce dalla registrazione. %%
 

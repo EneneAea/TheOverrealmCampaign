@@ -50,7 +50,7 @@ Shae'Kirr intanto sognava qualcuno che gli diceva «Vuoi fare a botte?», e la r
 La lettera li mandava tutti a quel paese. Diceva che non l'avevano rispettata. Dava del «coglione» a Shae'Kirr, e aggiungeva che l'aveva fatta ridere quando era andato a lagnarsi da lei, pregandola di tornare. Raccontava che aveva dovuto proteggere Kumbo da un «lottatore scalmanato che non sa usare le mani», e che nel frattempo si era pure presa le botte da un «uccellino imbestialito». Ringraziava Kumbo per il viaggio. Doveva rintracciare qualcuno, senza dire chi. E, per la prima volta, diceva il suo nome: **[[Fatina|Ana]]**.
 
 > [!quote] Dalla lettera di Ana
-> *Se davvero volete visitare casa mia, una delle tante, non venitemi a cercare: si trova in un bosco prima di arrivare a [[Lago di Lobat|Lobat]], nella direzione di [[Ynnho]]. Insomma, da dove dovete passare voi. Non che abbiate le idee chiarissime.*
+> *Se davvero volete visitare casa mia, una delle tante, non venitemi a cercare: si trova in un bosco prima di arrivare a [[Lago di Lowbath|Lobat]], nella direzione di [[Ynnho]]. Insomma, da dove dovete passare voi. Non che abbiate le idee chiarissime.*
 
 «È stato bello finché è durato», disse Kumbo. Il foglio, probabilmente, era stato strappato dal diario di Shae'Kirr. Anche il [[Corvo|corvo]] di Nybo, quello a cui non aveva mai dato un nome, la notte prima non c'era già più.
 
