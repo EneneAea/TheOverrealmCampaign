@@ -2,7 +2,9 @@
 tags:
   - documento
 ---
-Una lettera di Re [[Shopi]], consegnata da [[Lyra]] a [[Shae'Kirr]] e [[Kumbo Yag|Kumbo]] a [[Morthar]], la mattina in cui Shae'Kirr doveva «punire» Kumbo, mentre [[Nybo]] dormiva ancora.
+Una lettera di Re [[Shopi]], che [[Lyra]] consegna al gruppo a [[Morthar]] più avanti nella storia, probabilmente dopo la fase della [[Pseudosfera|pseudosfera]].
+
+%% La consegna non è ancora raccontata nella Saga di Morthar. %%
 
 # Testo
 > Tenendo in considerazione la circostanza d’eccezione creatasi nel territorio [[Valle di Canturia|Canturiano]] ex-Ushio delle Terre Esterne,
@@ -29,4 +31,4 @@ Una lettera di Re [[Shopi]], consegnata da [[Lyra]] a [[Shae'Kirr]] e [[Kumbo Ya
 > *Anno Ventisei*
 
 ## Compare in
-- [[01. Saga di Morthar#Capitolo V — Pseudosfera|Saga di Morthar, cap. V]]
+- [[01. Saga di Morthar|Saga di Morthar]] (non ancora raccontata)
