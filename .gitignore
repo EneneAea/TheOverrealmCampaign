@@ -9,3 +9,6 @@ tsconfig.tsbuildinfo
 private/
 .replit
 replit.nix
+
+# Bozze e appunti: solo in locale, non su GitHub
+content/99. Temp*/
