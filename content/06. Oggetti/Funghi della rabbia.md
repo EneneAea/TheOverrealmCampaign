@@ -24,3 +24,4 @@ Nessuno.
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
 - [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[03. Saga della Foresta grigia#Capitolo XXII — La cortina di cenere|Saga della Foresta grigia, cap. XXII]]

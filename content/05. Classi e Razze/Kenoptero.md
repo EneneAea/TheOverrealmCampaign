@@ -30,3 +30,4 @@ Del suo popolo si sa poco, e Nybo stesso si rende conto di saperne fin troppo po
 - [[02. Saga dei Pos Ronda#Capitolo VIII — La torre di vedetta|Saga dei Pos Ronda, cap. VIII]]
 - [[02. Saga dei Pos Ronda#Capitolo XIV — Il dirupo|Saga dei Pos Ronda, cap. XIV]]
 - [[03. Saga della Foresta grigia#Capitolo V — Il Signor Falco è scivolato|Saga della Foresta grigia, cap. V]]
+- [[03. Saga della Foresta grigia#Capitolo XXIV — Mio caro Rokham|Saga della Foresta grigia, cap. XXIV]]

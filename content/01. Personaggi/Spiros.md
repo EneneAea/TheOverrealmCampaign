@@ -6,6 +6,10 @@ Un personaggio che il gruppo ha incontrato in una parte del viaggio non ancora r
 
 Nella Foresta grigia, accanto al cadavere del [[Villico|villico]] dell'agguato, il gruppo ha trovato una [[Gabbia magnetica|gabbia]] dello stesso materiale; [[Kumbo Yag|Kumbo]] ricorda che nella caverna, davanti a una gabbia identica, aveva visto un ragnetto comparire dal nulla, come una copia di quello che c'era dentro. Shae'Kirr ha promesso a Nybo di ritrovare «quello stronzo di Spiros», per vedere se, anche staccandogli la testa, possa dire qualcosa su cosa sia successo ad [[Apteron]], o almeno che fine abbiano fatto i mortai rubati a [[Morthar]].
 
+Nell'[[Oasi centrale|oasi centrale]] delle [[Terre aride|terre aride]], un albero interrogato da Kumbo ha mostrato chi era passato di lì prima di loro: la sagoma di una creatura bassa, ingobbita e senza un braccio. Kumbo vi ha riconosciuto subito Spiros.
+
+%% DA VERIFICARE: quando e per mano di chi abbia perso il braccio. %%
+
 %% DA VERIFICARE: chi sia Spiros e la storia della sua caverna (nome trascritto a orecchio). È probabilmente la stessa «caverna di Spears» in cui [[Nybo]] aveva già sentito l'odore pungente della pozione rossa della [[Strega|strega]]. Al tavolo viene nominato anche un suo amico, «Yannis». %%
 
 ## Compare in
@@ -13,3 +17,4 @@ Nella Foresta grigia, accanto al cadavere del [[Villico|villico]] dell'agguato, 
 - [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
 - [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]

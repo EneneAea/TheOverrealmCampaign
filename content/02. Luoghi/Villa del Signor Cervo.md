@@ -87,3 +87,4 @@ Quando Shae'Kirr e Nybo spaccarono insieme la cupola, l'intero teatro cominciò 
 - [[03. Saga della Foresta grigia#Capitolo XIV — Lissy|Saga della Foresta grigia, cap. XIV]]
 - [[03. Saga della Foresta grigia#Capitolo XV — La ruota della fortuna|Saga della Foresta grigia, cap. XV]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
+- [[03. Saga della Foresta grigia#Capitolo XXVI — Cavalli d'ametista|Saga della Foresta grigia, cap. XXVI]]

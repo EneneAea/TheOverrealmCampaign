@@ -36,6 +36,7 @@ Viene da [[Apteron]], un villaggio della regione di Apatheia che oggi non esiste
 - **Livello 5.** Nella Foresta grigia ha scoperto di essere più veloce: i colpi partono quasi da soli, uno dopo l'altro, e al terzo pugno ha spezzato un albero a metà. Il suo ki ora attraversa gli alberi e arriva più lontano.
 - **L'ombra.** Nell'[[Oasi del cratere|oasi del cratere]] ha cercato di ritrovare la fusione con l'ombra del [[Passo Canturiano]]: nella sua oscurità sono comparse macchie grigie ferme nello spazio, e il ricordo del villaggio in fiamme lo ha travolto. Dopo una discussione con Kumbo sul suo obiettivo, ritrovare i genitori, ha espanso un'oscurità in cui non si propaga alcun suono ed è sparito per una notte.
 - **Cartografo.** Dalla cima dell'[[Albero gigante|albero gigante]] ha tracciato la prima grande mappa della sua vita, sulle [[Terre aride|terre aride]]. Ha preso gusto all'[[Occhio della creatura della torre|occhio della creatura della torre]].
+- **La carrozza rossa.** Si è calato nel relitto della [[Carrozza rossa|carrozza rossa]] e ne ha riportato una mappa, un [[Lettore di dischi|lettore]] con due dischi e la [[Lettera a Rokham|lettera a Rokham]]. Tra i tre è quello che capisce meglio l'[[Allspeak]]. È anche l'unico a sapere davvero che aspetto abbia la breccia di Ynnho.
 
 ## Compare in
 - [[01. Saga di Morthar|Saga di Morthar]]

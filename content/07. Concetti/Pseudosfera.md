@@ -19,9 +19,13 @@ Archimbold spiegò anche che la [[Morthar#Cava|cava]] di Morthar era essa stessa
 
 %% Questa parte (la "fase della pseudosfera") non è ancora raccontata nella Saga di Morthar: le informazioni vengono dai recap audio del Master e dalle precisazioni dell'utente. Il legame tra Archimbold e il Signor Levriero è confermato nella Saga della Foresta grigia. %%
 
+## Ciò che resta a Kumbo
+Nelle [[Terre aride|terre aride]], [[Kumbo Yag|Kumbo]] ha ritrovato per un istante la sensazione dei giorni passati nella pseudosfera della villa: il mondo intorno che gli obbediva. Sul viso gli sono ricomparsi i disegni viola di allora, e ha evocato dal nulla dei [[Cavallo|cavalli]] d'[[Ametista|ametista]].
+
 ## Compare in
 - [[01. Saga di Morthar#Capitolo V — Pseudosfera|Saga di Morthar, cap. V]]
 - [[03. Saga della Foresta grigia#Capitolo IX — Il diario del Levriero|Saga della Foresta grigia, cap. IX]]
 - [[03. Saga della Foresta grigia#Capitolo XIV — Lissy|Saga della Foresta grigia, cap. XIV]]
 - [[03. Saga della Foresta grigia#Interludio — Proiezioni mnemoniche|Saga della Foresta grigia, interludio]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
+- [[03. Saga della Foresta grigia#Capitolo XXVI — Cavalli d'ametista|Saga della Foresta grigia, cap. XXVI]]

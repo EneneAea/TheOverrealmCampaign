@@ -34,6 +34,11 @@ Nella villa l'ametista prese a incresparsi come la superficie di una goccia d'ac
 ## La crisi del sette di Shul
 Il giorno dopo, il sette di [[Shul]], un dolore lancinante esplose nella testa di Shae'Kirr e corse lungo le ali: le memorie conquistate in quei mesi si staccavano da lui, e l'ametista diventò rosa. Le piume caddero, il piumaggio si fece grigio come il [[Pongo|pongo]] e la sua materia sembrò trasformarsi in cartapesta. Nybo non riuscì a strappargli il ciondolo: era legato a lui. Poi l'ametista oscillò, lampeggiò e tornò viola; le ali si rigenerarono in un lampo violaceo e i ricordi tornarono. Dal cristallo saliva vapore, e l'armatura sotto di esso si era piegata per il calore. Secondo Kumbo, l'energia assorbita nel teatro era stata rilasciata contro Shae'Kirr; e un'ametista rosa sarebbe un'ametista che ha assorbito una concentrazione maggiore di flusso. Quando Shae'Kirr le chiese se potesse tornare rosa, l'ametista non rispose.
 
+## Nelle terre aride
+Nell'[[Oasi centrale|oasi centrale]], mentre Kumbo parlava con un albero avvolto da un reticolo viola, il ciondolo si accese e un filo di luce minuscolo andò a unirsi al reticolo. La mattina dopo Kumbo evocò dal nulla dei [[Cavallo|cavalli]] fatti interamente di ametista, e i raggi del cristallo si unirono alle onde disperse nell'aria.
+
+%% DA VERIFICARE: se l'ametista che si illumina durante l'evocazione sia quella di Shae'Kirr. %%
+
 %% DA VERIFICARE: la nuova capacità (al tavolo «Airbag arcano») ha una parte del testo cifrata, che i personaggi non conoscono; il legame con la crisi «di cartapesta» è un'ipotesi di Kumbo. %%
 
 %% DA VERIFICARE: l'origine del ciondolo di Shae'Kirr non è raccontata nelle Saghe. %%
@@ -63,3 +68,5 @@ Il giorno dopo, il sette di [[Shul]], un dolore lancinante esplose nella testa d
 - [[03. Saga della Foresta grigia#Capitolo XV — La ruota della fortuna|Saga della Foresta grigia, cap. XV]]
 - [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
 - [[03. Saga della Foresta grigia#Capitolo XVIII — La lettera di Ana|Saga della Foresta grigia, cap. XVIII]]
+- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]
+- [[03. Saga della Foresta grigia#Capitolo XXVI — Cavalli d'ametista|Saga della Foresta grigia, cap. XXVI]]

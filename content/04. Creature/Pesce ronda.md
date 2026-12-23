@@ -18,10 +18,14 @@ Nella pancia ha una sacca simile a una vescica, che produce calore e lo disperde
 Da due metri di pesce, Shae'Kirr ricavò solo due fettone buone. Cotte da Nybo, non sapevano di pesce: avevano un profumo intensissimo e si scioglievano in bocca.
 
 ## Luoghi in cui si può trovare:
-Nel lago dell'oasi del cratere.
+Nel lago dell'oasi del cratere e nel fiumiciattolo dell'[[Oasi centrale|oasi centrale]].
+
+# Il secondo pesce ronda
+Shae'Kirr ne pescò un altro, gigantesco, nell'oasi centrale; dietro si trascinò due pesci piccoli e normalissimi. Nybo ne ricavò quattro pezzi grandi e la solita sacca calda, e provò a farne un kleftiko al rosmarino, in una busta di pelle sotto la brace. Il vento spense il fuoco, e il pesce rimase crudo.
 
 %% DA VERIFICARE: il nome è un gioco di parole dei giocatori, non ufficiale; funzione della sacca calda. %%
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
 - [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]

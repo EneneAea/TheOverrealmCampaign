@@ -27,9 +27,10 @@ Topi, scoiattoli e tassi. Lungo il tronco, a una decina di metri d'altezza, altr
 ---
 
 # Cosa vi è successo
-[[Shae'Kirr]], [[Nybo]] e [[Kumbo Yag|Kumbo]] vi si accamparono dopo la partenza della [[Fatina|fatina]]. Shae'Kirr vi seppellì il blocco di ferro che lei aveva portato a lungo, e segnò il punto sul suo diario; Kumbo scelse di non saperlo. Nell'oasi Kumbo e Shae'Kirr respirarono le spore dei funghi, e l'Aarakocra aggredì Nybo; lì Nybo provò a ritrovare l'[[Oscurità|oscurità]] del [[Passo Canturiano]], e si allontanò dai compagni dopo una discussione con Kumbo. La mattina dopo, Nybo e Kumbo, trasformato in [[Ragno|ragno]] gigante, scalarono l'albero fino a un ramo panoramico a circa centodiciotto metri d'altezza.
+[[Shae'Kirr]], [[Nybo]] e [[Kumbo Yag|Kumbo]] vi si accamparono dopo la partenza della [[Fatina|fatina]]. Shae'Kirr vi seppellì il blocco di ferro che lei aveva portato a lungo, e segnò il punto sul suo diario; Kumbo scelse di non saperlo. Nell'oasi Kumbo e Shae'Kirr respirarono le spore dei funghi, e l'Aarakocra aggredì Nybo; lì Nybo provò a ritrovare l'[[Oscurità|oscurità]] del [[Passo Canturiano]], e si allontanò dai compagni dopo una discussione con Kumbo. La mattina dopo, Nybo e Kumbo, trasformato in [[Ragno|ragno]] gigante, scalarono l'albero fino a un ramo panoramico a circa centodiciotto metri d'altezza. Con la cenere in avvicinamento da est, il gruppo lasciò l'oasi quella mattina stessa, diretto prima alla [[Carrozza rossa|carrozza]] e poi all'[[Oasi centrale|oasi centrale]].
 
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
 - [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
 - [[03. Saga della Foresta grigia#Capitolo XXI — In cima al titano|Saga della Foresta grigia, cap. XXI]]
+- [[03. Saga della Foresta grigia#Capitolo XXII — La cortina di cenere|Saga della Foresta grigia, cap. XXII]]
