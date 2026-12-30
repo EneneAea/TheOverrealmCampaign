@@ -36,4 +36,4 @@ Dagli occhi di ragno, fatti fermentare nello zucchero, si ricava l'[[Occhio di r
 - [[02. Saga dei Pos Ronda#Capitolo XI — La strega|Saga dei Pos Ronda, cap. XI]]
 - [[02. Saga dei Pos Ronda#Capitolo XII — La gabbia|Saga dei Pos Ronda, cap. XII]]
 - [[02. Saga dei Pos Ronda#Capitolo XIX — L'erba di Khalid|Saga dei Pos Ronda, cap. XIX]]
-- [[03. Saga della Foresta grigia#Capitolo XXI — In cima al titano|Saga della Foresta grigia, cap. XXI]]
+- [[04. Saga delle Terre aride#Capitolo III — In cima al titano|Saga delle Terre aride, cap. III]]

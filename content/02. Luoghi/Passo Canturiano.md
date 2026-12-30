@@ -27,4 +27,4 @@ Il laghetto e la torre isolata che precedono l'imbocco del passo.
 - [[01. Saga di Morthar#Capitolo I — Due figure presso il laghetto|Saga di Morthar, cap. I]]
 - [[01. Saga di Morthar#Capitolo III — Il Passo Canturiano|Saga di Morthar, cap. III]]
 - [[02. Saga dei Pos Ronda#Capitolo XIV — Il dirupo|Saga dei Pos Ronda, cap. XIV]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]

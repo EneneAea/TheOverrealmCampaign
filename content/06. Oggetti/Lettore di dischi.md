@@ -28,4 +28,4 @@ Per Shae'Kirr quelle sono le parole essenziali per una strategia, forse di una l
 Il gruppo. Entrambi i dischi sono stati usati.
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XXIV — Mio caro Rokham|Saga della Foresta grigia, cap. XXIV]]
+- [[04. Saga delle Terre aride#Capitolo VI — Mio caro Rokham|Saga delle Terre aride, cap. VI]]

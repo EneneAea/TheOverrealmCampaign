@@ -42,6 +42,7 @@ Viene da [[Apteron]], un villaggio della regione di Apatheia che oggi non esiste
 - [[01. Saga di Morthar|Saga di Morthar]]
 - [[02. Saga dei Pos Ronda|Saga dei Pos Ronda]]
 - [[03. Saga della Foresta grigia|Saga della Foresta grigia]]
+- [[04. Saga delle Terre aride|Saga delle Terre aride]]
 
 %%
 Note del tavolo (nascoste):

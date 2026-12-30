@@ -20,4 +20,4 @@ Le crea Kumbo Yag.
 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XI — La strega|Saga dei Pos Ronda, cap. XI]]
-- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]
+- [[04. Saga delle Terre aride#Capitolo VII — Due secoli di cenere|Saga delle Terre aride, cap. VII]]

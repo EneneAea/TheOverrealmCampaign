@@ -24,4 +24,4 @@ Nei boschi, come il boschetto vicino alla fattoria di [[Karim]].
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo VI — I lupi del boschetto|Saga dei Pos Ronda, cap. VI]]
 - [[02. Saga dei Pos Ronda#Capitolo XXI — L'ultima mattina|Saga dei Pos Ronda, cap. XXI]]
-- [[03. Saga della Foresta grigia#Capitolo XXVII — Terra rossa|Saga della Foresta grigia, cap. XXVII]]
+- [[04. Saga delle Terre aride#Capitolo IX — Terra rossa|Saga delle Terre aride, cap. IX]]

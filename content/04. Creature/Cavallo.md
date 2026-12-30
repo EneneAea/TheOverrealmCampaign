@@ -34,5 +34,5 @@ Nell'[[Oasi centrale|oasi centrale]], con la cenere in arrivo, Kumbo ha evocato 
 - [[02. Saga dei Pos Ronda#Capitolo XIX — L'erba di Khalid|Saga dei Pos Ronda, cap. XIX]]
 - [[02. Saga dei Pos Ronda#Capitolo XX — Tre giorni a Massimo Confine|Saga dei Pos Ronda, cap. XX]]
 - [[02. Saga dei Pos Ronda#Capitolo XXII — Il telone|Saga dei Pos Ronda, cap. XXII]]
-- [[03. Saga della Foresta grigia#Capitolo XXVI — Cavalli d'ametista|Saga della Foresta grigia, cap. XXVI]]
-- [[03. Saga della Foresta grigia#Capitolo XXVII — Terra rossa|Saga della Foresta grigia, cap. XXVII]]
+- [[04. Saga delle Terre aride#Capitolo VIII — Cavalli d'ametista|Saga delle Terre aride, cap. VIII]]
+- [[04. Saga delle Terre aride#Capitolo IX — Terra rossa|Saga delle Terre aride, cap. IX]]

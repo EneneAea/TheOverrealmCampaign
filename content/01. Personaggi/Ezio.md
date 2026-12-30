@@ -13,4 +13,4 @@ Nel cuore della [[Morthar#Cava|cava di Morthar]] una creatura generata dalle ame
 - [[01. Saga di Morthar#Capitolo VI — La cava viola|Saga di Morthar, cap. VI]]
 - [[01. Saga di Morthar#Capitolo VII — I volti del passato|Saga di Morthar, cap. VII]]
 - [[03. Saga della Foresta grigia#Capitolo VIII — Il Totem della Forma|Saga della Foresta grigia, cap. VIII]]
-- [[03. Saga della Foresta grigia#Capitolo XXIV — Mio caro Rokham|Saga della Foresta grigia, cap. XXIV]]
+- [[04. Saga delle Terre aride#Capitolo VI — Mio caro Rokham|Saga delle Terre aride, cap. VI]]

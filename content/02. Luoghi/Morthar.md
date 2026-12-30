@@ -120,5 +120,5 @@ Nell'[[Oasi del cratere|oasi del cratere]], Shae'Kirr e Kumbo ne hanno costruito
 - [[03. Saga della Foresta grigia#Interludio — Proiezioni mnemoniche|Saga della Foresta grigia, interludio]]
 - [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
-- [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo I — Il titano nel cratere|Saga delle Terre aride, cap. I]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]

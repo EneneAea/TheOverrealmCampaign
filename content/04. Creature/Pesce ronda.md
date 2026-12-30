@@ -26,6 +26,6 @@ Shae'Kirr ne pescò un altro, gigantesco, nell'oasi centrale; dietro si trascin�
 %% DA VERIFICARE: il nome è un gioco di parole dei giocatori, non ufficiale; funzione della sacca calda. %%
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
-- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]
+- [[04. Saga delle Terre aride#Capitolo I — Il titano nel cratere|Saga delle Terre aride, cap. I]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]
+- [[04. Saga delle Terre aride#Capitolo VII — Due secoli di cenere|Saga delle Terre aride, cap. VII]]

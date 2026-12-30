@@ -20,5 +20,5 @@ Lyra lavora direttamente per lui, ed è forse l'emissaria di cui si fida di più
 - [[01. Saga di Morthar#Capitolo X — Il peso del sospetto|Saga di Morthar, cap. X]]
 - [[01. Saga di Morthar#Capitolo XI — Tre mesi e una porta sfondata|Saga di Morthar, cap. XI]]
 - [[03. Saga della Foresta grigia#Capitolo XVIII — La lettera di Ana|Saga della Foresta grigia, cap. XVIII]]
-- [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo I — Il titano nel cratere|Saga delle Terre aride, cap. I]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]

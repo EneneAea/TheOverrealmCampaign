@@ -21,4 +21,4 @@ Nel fiume vicino a [[Massimo Confine]]; una piccola è stata pescata anche alla 
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XVI — Khalid|Saga dei Pos Ronda, cap. XVI]]
 - [[02. Saga dei Pos Ronda#Capitolo XX — Tre giorni a Massimo Confine|Saga dei Pos Ronda, cap. XX]]
-- [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
+- [[04. Saga delle Terre aride#Capitolo I — Il titano nel cratere|Saga delle Terre aride, cap. I]]

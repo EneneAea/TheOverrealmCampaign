@@ -28,4 +28,4 @@ Nelle [[Terre aride|terre aride]], [[Kumbo Yag|Kumbo]] ha ritrovato per un istan
 - [[03. Saga della Foresta grigia#Capitolo XIV — Lissy|Saga della Foresta grigia, cap. XIV]]
 - [[03. Saga della Foresta grigia#Interludio — Proiezioni mnemoniche|Saga della Foresta grigia, interludio]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
-- [[03. Saga della Foresta grigia#Capitolo XXVI — Cavalli d'ametista|Saga della Foresta grigia, cap. XXVI]]
+- [[04. Saga delle Terre aride#Capitolo VIII — Cavalli d'ametista|Saga delle Terre aride, cap. VIII]]

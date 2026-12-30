@@ -23,4 +23,4 @@ La lingua di Nybo è l'apathiano, che nel mondo della campagna corrisponde al gr
 - [[02. Saga dei Pos Ronda#Capitolo IV — La notte della forgia|Saga dei Pos Ronda, cap. IV]]
 - [[03. Saga della Foresta grigia#Capitolo VIII — Il Totem della Forma|Saga della Foresta grigia, cap. VIII]]
 - [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]

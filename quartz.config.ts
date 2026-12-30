@@ -14,7 +14,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "it-IT",
-    baseUrl: "quartz.jzhao.xyz",
+    baseUrl: "eneneaea.github.io/TheOverrealmCampaign",
     ignorePatterns: ["private", "**/\\!templates", ".obsidian", "99. Temp*/**"],
     defaultDateType: "modified",
     theme: {

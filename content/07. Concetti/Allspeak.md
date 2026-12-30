@@ -7,4 +7,4 @@ La lingua in cui è scritta la [[Lettera a Rokham|lettera a Rokham]], che nel mo
 L'hanno appresa tutti e tre nello stesso istante, con una fitta alla testa, grazie al disco blu del [[Lettore di dischi|lettore]]. Ma in modo imperfetto, e non tutti allo stesso modo: [[Nybo]] la capisce meglio degli altri, Shae'Kirr meno di tutti.
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XXIV — Mio caro Rokham|Saga della Foresta grigia, cap. XXIV]]
+- [[04. Saga delle Terre aride#Capitolo VI — Mio caro Rokham|Saga delle Terre aride, cap. VI]]

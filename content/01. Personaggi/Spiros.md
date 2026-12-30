@@ -16,5 +16,5 @@ Nell'[[Oasi centrale|oasi centrale]] delle [[Terre aride|terre aride]], un alber
 - [[03. Saga della Foresta grigia#Capitolo IX — Il diario del Levriero|Saga della Foresta grigia, cap. IX]]
 - [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
-- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]
+- [[04. Saga delle Terre aride#Capitolo VII — Due secoli di cenere|Saga delle Terre aride, cap. VII]]

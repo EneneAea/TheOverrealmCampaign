@@ -9,4 +9,4 @@ Era con ogni probabilità legato alla [[Wayfinder Guild]]. Secondo [[Nybo]], chi
 %% DA VERIFICARE: il nome è trascritto a orecchio (Rokham, Rockham o Rocco). %%
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XXIV — Mio caro Rokham|Saga della Foresta grigia, cap. XXIV]]
+- [[04. Saga delle Terre aride#Capitolo VI — Mio caro Rokham|Saga delle Terre aride, cap. VI]]

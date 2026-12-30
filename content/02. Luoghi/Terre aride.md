@@ -40,7 +40,7 @@ Sopra le terre aride volano anche creature gigantesche dal corpo quasi umano e d
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XXII — Il telone|Saga dei Pos Ronda, cap. XXII]]
 - [[03. Saga della Foresta grigia#Capitolo XVIII — La lettera di Ana|Saga della Foresta grigia, cap. XVIII]]
-- [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
-- [[03. Saga della Foresta grigia#Capitolo XXI — In cima al titano|Saga della Foresta grigia, cap. XXI]]
-- [[03. Saga della Foresta grigia#Capitolo XXII — La cortina di cenere|Saga della Foresta grigia, cap. XXII]]
-- [[03. Saga della Foresta grigia#Capitolo XXVII — Terra rossa|Saga della Foresta grigia, cap. XXVII]]
+- [[04. Saga delle Terre aride#Capitolo I — Il titano nel cratere|Saga delle Terre aride, cap. I]]
+- [[04. Saga delle Terre aride#Capitolo III — In cima al titano|Saga delle Terre aride, cap. III]]
+- [[04. Saga delle Terre aride#Capitolo IV — La cortina di cenere|Saga delle Terre aride, cap. IV]]
+- [[04. Saga delle Terre aride#Capitolo IX — Terra rossa|Saga delle Terre aride, cap. IX]]

@@ -19,4 +19,4 @@ La lettera trovata nella scatola di metallo della [[Carrozza rossa|carrozza ross
 %% DA VERIFICARE: il testo è noto solo per frammenti tradotti a braccio al tavolo; il nome del destinatario è trascritto a orecchio (Rokham, Rockham o Rocco). %%
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XXIV — Mio caro Rokham|Saga della Foresta grigia, cap. XXIV]]
+- [[04. Saga delle Terre aride#Capitolo VI — Mio caro Rokham|Saga delle Terre aride, cap. VI]]

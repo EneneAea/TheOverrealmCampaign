@@ -41,4 +41,4 @@ Una volta Nybo chiese a suo padre [[Ezio]] da dove venisse la parola «ki». La 
 - [[03. Saga della Foresta grigia#Capitolo VIII — Il Totem della Forma|Saga della Foresta grigia, cap. VIII]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
 - [[03. Saga della Foresta grigia#Capitolo XVIII — La lettera di Ana|Saga della Foresta grigia, cap. XVIII]]
-- [[03. Saga della Foresta grigia#Capitolo XXIV — Mio caro Rokham|Saga della Foresta grigia, cap. XXIV]]
+- [[04. Saga delle Terre aride#Capitolo VI — Mio caro Rokham|Saga delle Terre aride, cap. VI]]

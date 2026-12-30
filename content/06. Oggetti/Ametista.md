@@ -68,5 +68,5 @@ Nell'[[Oasi centrale|oasi centrale]], mentre Kumbo parlava con un albero avvolto
 - [[03. Saga della Foresta grigia#Capitolo XV — La ruota della fortuna|Saga della Foresta grigia, cap. XV]]
 - [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
 - [[03. Saga della Foresta grigia#Capitolo XVIII — La lettera di Ana|Saga della Foresta grigia, cap. XVIII]]
-- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]
-- [[03. Saga della Foresta grigia#Capitolo XXVI — Cavalli d'ametista|Saga della Foresta grigia, cap. XXVI]]
+- [[04. Saga delle Terre aride#Capitolo VII — Due secoli di cenere|Saga delle Terre aride, cap. VII]]
+- [[04. Saga delle Terre aride#Capitolo VIII — Cavalli d'ametista|Saga delle Terre aride, cap. VIII]]

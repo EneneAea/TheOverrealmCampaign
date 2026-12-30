@@ -19,4 +19,4 @@ Minuscole sfere verdi e luminose, capaci di riparare ciò che è distrutto. [[Sh
 ## Compare in
 - [[03. Saga della Foresta grigia#Capitolo I — L'altra riva|Saga della Foresta grigia, cap. I]]
 - [[03. Saga della Foresta grigia#Capitolo VIII — Il Totem della Forma|Saga della Foresta grigia, cap. VIII]]
-- [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
+- [[04. Saga delle Terre aride#Capitolo I — Il titano nel cratere|Saga delle Terre aride, cap. I]]

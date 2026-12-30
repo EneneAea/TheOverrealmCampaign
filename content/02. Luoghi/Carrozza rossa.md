@@ -31,5 +31,5 @@ Nybo si calò all'interno, legato alla corda di [[Shae'Kirr]], e ne riportò:
 %% DA VERIFICARE: a chi appartenesse, quanto sia antica e come sia finita nella conca. «Carrozza rossa» è un nome descrittivo, non ufficiale. %%
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XXII — La cortina di cenere|Saga della Foresta grigia, cap. XXII]]
-- [[03. Saga della Foresta grigia#Capitolo XXIII — La carrozza rossa|Saga della Foresta grigia, cap. XXIII]]
+- [[04. Saga delle Terre aride#Capitolo IV — La cortina di cenere|Saga delle Terre aride, cap. IV]]
+- [[04. Saga delle Terre aride#Capitolo V — La carrozza rossa|Saga delle Terre aride, cap. V]]

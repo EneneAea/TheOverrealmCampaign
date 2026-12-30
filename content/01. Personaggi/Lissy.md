@@ -24,4 +24,4 @@ La madre di [[Kumbo Yag|Kumbo]]. [[Nybo]] e [[Shae'Kirr]] l'hanno conosciuta sen
 - [[03. Saga della Foresta grigia#Capitolo XIV — Lissy|Saga della Foresta grigia, cap. XIV]]
 - [[03. Saga della Foresta grigia#Capitolo XVI — Il settimo giorno di Shul|Saga della Foresta grigia, cap. XVI]]
 - [[03. Saga della Foresta grigia#Capitolo XVII — La gabbia|Saga della Foresta grigia, cap. XVII]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]

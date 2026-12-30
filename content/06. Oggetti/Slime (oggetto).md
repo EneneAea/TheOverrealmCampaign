@@ -30,5 +30,5 @@ Shae'Kirr e Nybo, che raccolsero le palle di slime nella palude. [[Kumbo Yag|Kum
 - [[02. Saga dei Pos Ronda#Capitolo X — La casa sul laghetto|Saga dei Pos Ronda, cap. X]]
 - [[02. Saga dei Pos Ronda#Capitolo XIV — Il dirupo|Saga dei Pos Ronda, cap. XIV]]
 - [[02. Saga dei Pos Ronda#Capitolo XXII — Il telone|Saga dei Pos Ronda, cap. XXII]]
-- [[03. Saga della Foresta grigia#Capitolo XXI — In cima al titano|Saga della Foresta grigia, cap. XXI]]
-- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]
+- [[04. Saga delle Terre aride#Capitolo III — In cima al titano|Saga delle Terre aride, cap. III]]
+- [[04. Saga delle Terre aride#Capitolo VII — Due secoli di cenere|Saga delle Terre aride, cap. VII]]

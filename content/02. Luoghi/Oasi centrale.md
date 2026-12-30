@@ -26,4 +26,4 @@ Alla domanda su chi altro fosse passato di lì, rispose con delle sagome viola: 
 Poco prima dell'alba il vento si alzò e la cenere cominciò ad avvicinarsi più in fretta. Il gruppo lasciò l'oasi sui [[Cavallo|cavalli]] d'[[Ametista|ametista]] evocati da Kumbo.
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XXV — Due secoli di cenere|Saga della Foresta grigia, cap. XXV]]
+- [[04. Saga delle Terre aride#Capitolo VII — Due secoli di cenere|Saga delle Terre aride, cap. VII]]

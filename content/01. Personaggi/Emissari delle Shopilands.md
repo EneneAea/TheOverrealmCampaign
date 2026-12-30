@@ -21,4 +21,4 @@ Non tutti, però, sembrano fedeli al Re. Lyra, che risponde direttamente a Shopi
 - [[01. Saga di Morthar#Capitolo X — Il peso del sospetto|Saga di Morthar, cap. X]]
 - [[01. Saga di Morthar#Capitolo XI — Tre mesi e una porta sfondata|Saga di Morthar, cap. XI]]
 - [[02. Saga dei Pos Ronda#Capitolo XXIII — La forgia e l'ossidiana|Saga dei Pos Ronda, cap. XXIII]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]

@@ -33,4 +33,4 @@ Fu proprio in quel dialogo, nella pseudosfera, che la proiezione di Ulrich disse
 - [[01. Saga di Morthar#Capitolo XII — L'assalto a Morthar|Saga di Morthar, cap. XII]]
 - [[02. Saga dei Pos Ronda#Capitolo IX — L'ascia di Ulrich|Saga dei Pos Ronda, cap. IX]]
 - [[03. Saga della Foresta grigia#Interludio — Proiezioni mnemoniche|Saga della Foresta grigia, interludio]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]

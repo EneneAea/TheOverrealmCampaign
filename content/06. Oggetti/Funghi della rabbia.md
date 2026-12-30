@@ -22,6 +22,6 @@ Il gruppo pensa che, chiusi in un sacchetto, potrebbero tornare utili contro i n
 Nessuno.
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XIX — Il titano nel cratere|Saga della Foresta grigia, cap. XIX]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
-- [[03. Saga della Foresta grigia#Capitolo XXII — La cortina di cenere|Saga della Foresta grigia, cap. XXII]]
+- [[04. Saga delle Terre aride#Capitolo I — Il titano nel cratere|Saga delle Terre aride, cap. I]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]
+- [[04. Saga delle Terre aride#Capitolo IV — La cortina di cenere|Saga delle Terre aride, cap. IV]]

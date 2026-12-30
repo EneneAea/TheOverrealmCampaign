@@ -21,4 +21,4 @@ La [[Carrozza rossa|carrozza rossa]] delle [[Terre aride|terre aride]], antichis
 %% DA VERIFICARE: tutto ciò che si sa viene da una lettura parziale della lettera. %%
 
 ## Compare in
-- [[03. Saga della Foresta grigia#Capitolo XXIV — Mio caro Rokham|Saga della Foresta grigia, cap. XXIV]]
+- [[04. Saga delle Terre aride#Capitolo VI — Mio caro Rokham|Saga delle Terre aride, cap. VI]]

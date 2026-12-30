@@ -45,6 +45,7 @@ Del suo passato ricorda pochissimo. Per gli abitanti di [[Lowbath]] è stato per
 - [[01. Saga di Morthar|Saga di Morthar]]
 - [[02. Saga dei Pos Ronda|Saga dei Pos Ronda]]
 - [[03. Saga della Foresta grigia|Saga della Foresta grigia]]
+- [[04. Saga delle Terre aride|Saga delle Terre aride]]
 
 %%
 Note del tavolo (nascoste):

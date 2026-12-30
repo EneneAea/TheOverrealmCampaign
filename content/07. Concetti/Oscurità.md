@@ -27,4 +27,4 @@ Il potere di [[Nybo]]: facendo vibrare il proprio corpo, il [[Kenoptero]] genera
 - [[02. Saga dei Pos Ronda#Capitolo VII — L'aria di un altro mondo|Saga dei Pos Ronda, cap. VII]]
 - [[03. Saga della Foresta grigia#Capitolo VII — Di nuovo lunedì|Saga della Foresta grigia, cap. VII]]
 - [[03. Saga della Foresta grigia#Capitolo XV — La ruota della fortuna|Saga della Foresta grigia, cap. XV]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]

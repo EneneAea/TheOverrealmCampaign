@@ -33,7 +33,7 @@ Shae'Kirr, che lo tiene nello zaino. Lo aveva conservato Kumbo.
 ## Compare in
 - [[02. Saga dei Pos Ronda#Capitolo XVII — La Torre del Cuoio|Saga dei Pos Ronda, cap. XVII]]
 - [[02. Saga dei Pos Ronda#Capitolo XVIII — Il fuoco del sole|Saga dei Pos Ronda, cap. XVIII]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
-- [[03. Saga della Foresta grigia#Capitolo XXI — In cima al titano|Saga della Foresta grigia, cap. XXI]]
-- [[03. Saga della Foresta grigia#Capitolo XXII — La cortina di cenere|Saga della Foresta grigia, cap. XXII]]
-- [[03. Saga della Foresta grigia#Capitolo XXVI — Cavalli d'ametista|Saga della Foresta grigia, cap. XXVI]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]
+- [[04. Saga delle Terre aride#Capitolo III — In cima al titano|Saga delle Terre aride, cap. III]]
+- [[04. Saga delle Terre aride#Capitolo IV — La cortina di cenere|Saga delle Terre aride, cap. IV]]
+- [[04. Saga delle Terre aride#Capitolo VIII — Cavalli d'ametista|Saga delle Terre aride, cap. VIII]]

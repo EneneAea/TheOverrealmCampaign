@@ -28,4 +28,4 @@ Nelle proiezioni mnemoniche in cui finì il [[Signorino Alce]], a Morthar, un ti
 - [[02. Saga dei Pos Ronda#Capitolo XXIII — La forgia e l'ossidiana|Saga dei Pos Ronda, cap. XXIII]]
 - [[03. Saga della Foresta grigia#Capitolo VII — Di nuovo lunedì|Saga della Foresta grigia, cap. VII]]
 - [[03. Saga della Foresta grigia#Interludio — Proiezioni mnemoniche|Saga della Foresta grigia, interludio]]
-- [[03. Saga della Foresta grigia#Capitolo XX — L'occhio e l'ombra|Saga della Foresta grigia, cap. XX]]
+- [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]
