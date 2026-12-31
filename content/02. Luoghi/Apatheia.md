@@ -18,3 +18,6 @@ Tredici parole di apathiano erano racchiuse nel disco verde del [[Lettore di dis
 Nel mondo reale l'*apatheia* era un ideale degli stoici: lo stato di chi non si lascia turbare dalle emozioni. Un nome che, per la regione di Nybo, potrebbe non essere affatto casuale. Nella [[Morthar#Cava|cava]] di [[Morthar]], la creatura che prese il volto di suo padre [[Ezio]] lo accusò di essere «l'erede perfetto del nostro mortale silenzio», e chiamò quel silenzio «il peccato che ci ha ucciso». Un popolo che tace le proprie emozioni, in una terra che si chiama letteralmente «assenza di passioni».
 
 %% Interpretazione del nome, non confermata in gioco dal Master. %%
+
+## Compare in
+- [[04. Saga delle Terre aride#Capitolo VI — Mio caro Rokham|Saga delle Terre aride, cap. VI]]

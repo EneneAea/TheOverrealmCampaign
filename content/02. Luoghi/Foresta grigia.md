@@ -11,7 +11,7 @@ Vista dall'alto della [[Torre della Forgia]] sembra un bosco qualunque a cui qua
 ---
 
 # Cosa vi è successo
-Il gruppo vi è entrato al completo, con la [[Fatina|fatina]]. Dopo una trentina di minuti di cammino, con la sensazione di essere osservati da ogni direzione, è caduto in un agguato: decine di creature fatte di luce grigia, dal corpo identico a quello delle fatine e armate di spade di ferro luminose, guidate da un predone con una lunga veste, un libro e cinque o sei totem dorati alla cintura. Il predone trascinava con una catena un cubo di materiale magnetico, che ha scagliato in mezzo a loro e che si è aperto in una griglia, generando un campo magnetico.
+Il gruppo vi è entrato al completo, con la [[Fatina|fatina]]. Dopo una trentina di minuti di cammino, con la sensazione di essere osservati da ogni direzione, è caduto in un agguato: decine di [[Fatine grigie|creature fatte di luce grigia]], dal corpo identico a quello delle fatine e armate di spade di ferro luminose, guidate da un [[Predone della Foresta grigia|predone]] con una lunga veste, un libro e cinque o sei totem dorati alla cintura. Il predone trascinava con una catena un cubo di materiale magnetico, che ha scagliato in mezzo a loro e che si è aperto in una griglia, generando un campo magnetico.
 
 Da lì in poi, il vuoto. [[Shae'Kirr]] e [[Nybo]] si sono risvegliati un giorno dopo in una piccola piazzola con panchine disposte in cerchio e, al centro, la statua di una [[Rana di pietra|rana]] che li seguiva con gli occhi e che, distrutta, veniva ricomposta da minuscole [[Sfere di esperienza|sfere verdi]]. Accanto a loro c'era un [[Totem d'oro|totem d'oro]]; [[Kumbo Yag|Kumbo]], la fatina e gli zaini erano spariti.
 

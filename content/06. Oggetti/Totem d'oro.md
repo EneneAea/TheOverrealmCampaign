@@ -13,7 +13,7 @@ Oro purissimo, di fattura elegante. Raffigura un [[Villico|villico]] e, al posto
 ## Proprietà:
 Sconosciute. È spento e non reagisce a niente; nemmeno la vibrazione di [[Nybo]] ne rivela qualcosa.
 
-Nel ricordo dell'agguato nella Foresta grigia, il predone che guidava le creature grigie portava alla cintura cinque o sei totem dorati.
+Nel ricordo dell'agguato nella Foresta grigia, il [[Predone della Foresta grigia|predone]] che guidava le [[Fatine grigie|creature grigie]] portava alla cintura cinque o sei totem dorati.
 
 Dopo il crollo della villa, nella Foresta grigia, il gruppo ne ha trovato uno quasi identico, ma con due piccole ali da fatina e gli occhi accesi: il [[Totem d'oro alato|totem d'oro alato]].
 

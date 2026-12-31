@@ -9,7 +9,7 @@ Il portone è gigantesco, a due ante, pensato per lasciar passare carichi indust
 ---
 
 # La creatura della torre
-Khalid non ci era mai entrato, ma di notte sentiva provenire dalla torre rumori strani. Quando il gruppo l'ha esplorata, dall'alto è precipitato un cavallo squarciato a metà; rannicchiata su una finestra, nella parte più buia, c'era una creatura alta più di due metri, con grandi ali blu scuro ridotte a brandelli, ossa sporgenti, una bocca minuscola e sei occhi verdi capaci di ipnotizzare. I tre l'hanno abbattuta spingendola nel fascio di sole del lucernario, dove ha preso fuoco. [[Kumbo Yag|Kumbo]] ha conservato uno dei suoi occhi. Vedi [[Occhio della creatura della torre]].
+Khalid non ci era mai entrato, ma di notte sentiva provenire dalla torre rumori strani. Quando il gruppo l'ha esplorata, dall'alto è precipitato un cavallo squarciato a metà; rannicchiata su una finestra, nella parte più buia, c'era [[Creature alate|una creatura alta]] più di due metri, con grandi ali blu scuro ridotte a brandelli, ossa sporgenti, una bocca minuscola e sei occhi verdi capaci di ipnotizzare. I tre l'hanno abbattuta spingendola nel fascio di sole del lucernario, dove ha preso fuoco. [[Kumbo Yag|Kumbo]] ha conservato uno dei suoi occhi. Vedi [[Occhio della creatura della torre]].
 
 Non era l'unica. Nelle [[Terre aride|terre aride]] un albero ha mostrato a Kumbo sagome della stessa forma, di varie grandezze, fino a un gruppo intero. Il giorno dopo, creature gigantesche dal corpo quasi umano e dalle ali a brandelli seguivano i protagonisti dall'alto; davanti alla tempesta di cenere hanno virato, spaventate, verso [[Ynnho]].
 
@@ -35,3 +35,4 @@ Il bagno si fa nelle vasche al piano terra, la rifinitura sul soppalco. In tre g
 - [[04. Saga delle Terre aride#Capitolo I — Il titano nel cratere|Saga delle Terre aride, cap. I]]
 - [[04. Saga delle Terre aride#Capitolo II — L'occhio e l'ombra|Saga delle Terre aride, cap. II]]
 - [[04. Saga delle Terre aride#Capitolo VII — Due secoli di cenere|Saga delle Terre aride, cap. VII]]
+- [[04. Saga delle Terre aride#Capitolo IX — Terra rossa|Saga delle Terre aride, cap. IX]]

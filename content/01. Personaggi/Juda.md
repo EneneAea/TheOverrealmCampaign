@@ -11,7 +11,7 @@ Uno dei tre [[Emissari delle Shopilands]] che i protagonisti hanno trovato a [[M
 Si sospetta che possa essere coinvolto direttamente nelle manomissioni di cui ha parlato [[Lyra]]: se così fosse, avrebbe tradito la volontà del re [[Shopi]].
 
 ## Nella storia
-Durante la passeggiata notturna di [[Nybo]], Juda sorvegliava l'ingresso della [[Morthar#Cava|cava]], compiacendosi ad alta voce della propria efficienza con fare eccentrico e narcisistico. Fu lui ad accogliere i tre all'uscita dalla cava e a invitarli a festeggiare all'osteria "La Capra Canta". Con Lucius e Lyra si materializzò nella casa del [[Miroslavo|capovillaggio]] per liberarli, e con Lucius trattò con [[Shae'Kirr]] la proroga di tre mesi sul futuro di Morthar: in quell'occasione sconfisse l'Aarakocra a braccio di ferro.
+Durante la passeggiata notturna di [[Nybo]], Juda sorvegliava l'ingresso della [[Morthar#Cava|cava]], compiacendosi ad alta voce della propria efficienza con fare eccentrico e narcisistico. Fu lui ad accogliere i tre all'uscita dalla cava e a invitarli a festeggiare all'osteria "[[La Capra Canta|La Capra Canta]]". Con Lucius e Lyra si materializzò nella casa del [[Miroslavo|capovillaggio]] per liberarli, e con Lucius trattò con [[Shae'Kirr]] la proroga di tre mesi sul futuro di Morthar: in quell'occasione sconfisse l'Aarakocra a braccio di ferro.
 
 Ben lontano da Morthar, sulle lavagne della [[Torre della Forgia]] a [[Massimo Confine]], Nybo ha letto il suo nome: non tra quelli degli operai, ma in una nota a parte, come se fosse stato lui a mandare l'ordine. Il committente.
 

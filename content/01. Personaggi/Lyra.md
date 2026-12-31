@@ -20,7 +20,7 @@ Nybo la vide per la prima volta durante la sua passeggiata notturna a Morthar: d
 
 Comunica con Nybo attraverso lettere incantate, il cui vero testo appare solo nelle condizioni giuste. La prima, uno scioglilingua in apparenza, lo avvertiva di collaborare qualunque cosa gli chiedessero: poco dopo i tre furono rapiti dal [[Miroslavo|capovillaggio]], e furono proprio gli emissari a liberarli. Nella [[Lettera di Lyra a Nybo 2|seconda]] gli rivelò di lavorare per il Re e di indagare sulle manomissioni nei registri degli altri emissari; Nybo riuscì a nasconderne il contenuto a [[Lucius]] allontanandosi dall'Ametista Rosa, che disturbava l'incantesimo.
 
-Si teletrasporta, e ha osservato Nybo di nascosto davanti ai campi guariti di Morthar. Alla festa all'osteria "La Capra Canta" rimase sinceramente colpita dalle mosse da maestro che Nybo, alla sua prima partita a scacchi, fece contro di lei. Ha un modo tutto suo di mostrare affetto: lo ha cacciato di casa a calci, salvo poi trascinarlo con sé alla seconda richiesta.
+Si teletrasporta, e ha osservato Nybo di nascosto davanti ai campi guariti di Morthar. Alla festa all'osteria "[[La Capra Canta|La Capra Canta]]" rimase sinceramente colpita dalle mosse da maestro che Nybo, alla sua prima partita a scacchi, fece contro di lei. Ha un modo tutto suo di mostrare affetto: lo ha cacciato di casa a calci, salvo poi trascinarlo con sé alla seconda richiesta.
 
 Durante l'assalto a Morthar comparve alle spalle del gruppo e aprì tre portali, da cui uscirono enormi lupi scuri come il vuoto, che parlavano con la sua voce. Mentre controllava i lupi non poteva difendersi, e una freccia la colpì; poi aiutò a condurre i superstiti nella [[Morthar#Cava|cava]].
 

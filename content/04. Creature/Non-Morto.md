@@ -27,7 +27,7 @@ Non tutti sono uguali. Quelli armati si sono dimostrati più furbi degli altri; 
 
 Kumbo ha un terrore profondo dei non-morti, che lo paralizza davanti a loro. Si chiede se sia possibile far tornare umano uno zombie, e spera di trovare una risposta là dove il gruppo è diretto.
 
-Anche altre creature sono state considerate non-morti: la creatura alata della [[Torre del Cuoio]], che prendeva fuoco alla luce del sole e che, consumata dalle fiamme, ha mostrato organi umani distorti; e, in un certo senso, [[Rami]], diventato una specie di non-morto, come posseduto, finché un po' di gorgonzola con dell'[[Ametista|ametista]] non lo ha fatto riprendere.
+Anche altre creature sono state considerate non-morti: la [[Creature alate|creatura alata]] della [[Torre del Cuoio]], che prendeva fuoco alla luce del sole e che, consumata dalle fiamme, ha mostrato organi umani distorti; e, in un certo senso, [[Rami]], diventato una specie di non-morto, come posseduto, finché un po' di gorgonzola con dell'[[Ametista|ametista]] non lo ha fatto riprendere.
 
 # Incontri
 - A [[Moone]], un non-morto ha ferito Nybo scagliandogli una scheggia di vetro da una finestra; [[Shae'Kirr]] ha sfondato il tetto per lasciar entrare il sole e lo ha finito. Esplorando le altre case, Kumbo evitava ogni scontro con i non-morti.

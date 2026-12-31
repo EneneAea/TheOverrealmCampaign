@@ -21,7 +21,7 @@ Da due metri di pesce, Shae'Kirr ricavò solo due fettone buone. Cotte da Nybo, 
 Nel lago dell'oasi del cratere e nel fiumiciattolo dell'[[Oasi centrale|oasi centrale]].
 
 # Il secondo pesce ronda
-Shae'Kirr ne pescò un altro, gigantesco, nell'oasi centrale; dietro si trascinò due pesci piccoli e normalissimi. Nybo ne ricavò quattro pezzi grandi e la solita sacca calda, e provò a farne un kleftiko al rosmarino, in una busta di pelle sotto la brace. Il vento spense il fuoco, e il pesce rimase crudo.
+Shae'Kirr ne pescò un altro, gigantesco, nell'oasi centrale; dietro si trascinò due pesci piccoli e normalissimi. Nybo ne ricavò quattro pezzi grandi e la solita sacca calda, e provò a farne un [[Kleftiko|kleftiko]] al rosmarino, in una busta di pelle sotto la brace. Il vento spense il fuoco, e il pesce rimase crudo.
 
 %% DA VERIFICARE: il nome è un gioco di parole dei giocatori, non ufficiale; funzione della sacca calda. %%
 

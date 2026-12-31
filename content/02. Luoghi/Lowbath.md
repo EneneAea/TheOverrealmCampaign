@@ -14,3 +14,4 @@ Nei pressi della città si trova il [[Lago di Lowbath]], nel cui sotterraneo Sha
 
 ## Compare in
 - [[01. Saga di Morthar#Capitolo IV — La città dei gettoni|Saga di Morthar, cap. IV]]
+- [[03. Saga della Foresta grigia#Capitolo XVIII — La lettera di Ana|Saga della Foresta grigia, cap. XVIII]]

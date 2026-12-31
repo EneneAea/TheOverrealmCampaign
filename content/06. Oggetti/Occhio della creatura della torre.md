@@ -5,7 +5,7 @@ aliases:
   - occhio della creatura della torre
   - occhio della creatura
 ---
-Uno dei sei occhi della creatura alata che infestava la [[Torre del Cuoio]], a [[Massimo Confine]]. Durante lo scontro la frusta di spine di [[Kumbo Yag|Kumbo]] gliel'aveva strappato dall'orbita, e il druido lo ha conservato.
+Uno dei sei occhi della [[Creature alate|creatura alata]] che infestava la [[Torre del Cuoio]], a [[Massimo Confine]]. Durante lo scontro la frusta di spine di [[Kumbo Yag|Kumbo]] gliel'aveva strappato dall'orbita, e il druido lo ha conservato.
 
 # Informazioni Generali:
 ## Aspetto:

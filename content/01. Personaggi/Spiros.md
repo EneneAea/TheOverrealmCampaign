@@ -2,7 +2,7 @@
 tags:
   - personaggio
 ---
-Un personaggio che il gruppo ha incontrato in una parte del viaggio non ancora raccontata, e di cui non serba un buon ricordo. Alla «caverna di Spiros» i protagonisti hanno visto un materiale magnetico: lo stesso del cubo che il predone trascinava con una catena nella [[Foresta grigia]].
+Un personaggio che il gruppo ha incontrato in una parte del viaggio non ancora raccontata, e di cui non serba un buon ricordo. Alla «caverna di Spiros» i protagonisti hanno visto un materiale magnetico: lo stesso del cubo che il [[Predone della Foresta grigia|predone]] trascinava con una catena nella [[Foresta grigia]].
 
 Nella Foresta grigia, accanto al cadavere del [[Villico|villico]] dell'agguato, il gruppo ha trovato una [[Gabbia magnetica|gabbia]] dello stesso materiale; [[Kumbo Yag|Kumbo]] ricorda che nella caverna, davanti a una gabbia identica, aveva visto un ragnetto comparire dal nulla, come una copia di quello che c'era dentro. Shae'Kirr ha promesso a Nybo di ritrovare «quello stronzo di Spiros», per vedere se, anche staccandogli la testa, possa dire qualcosa su cosa sia successo ad [[Apteron]], o almeno che fine abbiano fatto i mortai rubati a [[Morthar]].
 

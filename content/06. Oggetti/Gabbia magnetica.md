@@ -16,7 +16,7 @@ Una gabbia a sbarre, di un metallo freddissimo.
 - **Attira qualcosa di profondo.** Infilando un dito tra le sbarre, prima [[Nybo]] e poi [[Kumbo Yag|Kumbo]] sentirono qualcosa nel profondo del proprio corpo, che non era il sangue né il [[Ki|ki]], e che la gabbia tirava dolcemente verso il proprio centro.
 - **Copie.** Kumbo ricordava che nella caverna di Spiros, davanti a una gabbia identica, aveva visto un ragnetto comparire dal nulla, come una copia di quello che c'era dentro. Un verme messo nella gabbia, invece, non produsse niente.
 
-Nybo ricordò che il morto era il villico dell'agguato: mentre le creature grigie li assalivano, era lui che cercava di afferrare la [[Fatina|fatina]] per gettarla in quella gabbia. Secondo Kumbo, la gabbia avrebbe potuto crearne delle copie al servizio di chi la possedeva: le fatine grigie. La fatina, spaventata, se ne tenne lontana.
+Nybo ricordò che il morto era il villico dell'agguato: mentre le creature grigie li assalivano, era lui che cercava di afferrare la [[Fatina|fatina]] per gettarla in quella gabbia. Secondo Kumbo, la gabbia avrebbe potuto crearne delle copie al servizio di chi la possedeva: le [[Fatine grigie|fatine grigie]]. La fatina, spaventata, se ne tenne lontana.
 
 Kumbo voleva tenerla, per strappare le armi di mano ai nemici in battaglia; Nybo e Shae'Kirr avevano paura anche solo di portarsela dietro. Nybo decise di spaccarla.
 

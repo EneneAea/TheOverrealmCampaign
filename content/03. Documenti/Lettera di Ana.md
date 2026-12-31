@@ -3,7 +3,7 @@ tags:
   - documento
   - lettera
 ---
-Il biglietto che la [[Fatina|fatina]] lasciò attaccato alla tenda di [[Shae'Kirr]], nella [[Foresta grigia]], la notte in cui se ne andò. Davanti all'ingresso della tenda lasciò anche il sacco con il blocco di ferro che aveva portato per tutto quel tempo. Il foglio, probabilmente, è stato strappato dal diario di Shae'Kirr.
+Il biglietto che la [[Fatina|fatina]] lasciò attaccato alla tenda di [[Shae'Kirr]], nella [[Foresta grigia]], la notte in cui se ne andò. Davanti all'ingresso della tenda lasciò anche il sacco con il [[Blocco di ferro|blocco di ferro]] che aveva portato per tutto quel tempo. Il foglio, probabilmente, è stato strappato dal diario di Shae'Kirr.
 
 La lesse ad alta voce [[Kumbo Yag|Kumbo]]. La fatina li mandava tutti a quel paese e diceva che non l'avevano rispettata. Ringraziava Kumbo per il viaggio, e diceva di dover rintracciare qualcuno, senza dire chi. E, per la prima volta, firmava con il suo nome: Ana.
 

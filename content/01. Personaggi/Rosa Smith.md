@@ -2,7 +2,7 @@
 tags:
   - personaggio
 ---
-La proprietaria dell'osteria "La Capra Canta" di [[Morthar]]. Quando il gruppo la conobbe era incinta e visibilmente malata, e tossiva di continuo anche mentre parlava con gli avventori.
+La proprietaria dell'osteria "[[La Capra Canta|La Capra Canta]]" di [[Morthar]]. Quando il gruppo la conobbe era incinta e visibilmente malata, e tossiva di continuo anche mentre parlava con gli avventori.
 
 Fu lei a spiegare a [[Shae'Kirr]] che gli smeraldi, in città, non erano moneta legale, mandandolo dal macellaio [[Stranamore]] a cambiarli in gettoni; prima di andarsene, però, l'Aarakocra le ordinò parecchie birre.
 

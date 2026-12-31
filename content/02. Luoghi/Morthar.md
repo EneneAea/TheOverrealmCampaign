@@ -15,7 +15,7 @@ In città i protagonisti hanno incontrato degli [[Emissari delle Shopilands|emis
 La prima zona che i protagonisti hanno raggiunto, arrivando dal [[Passo Canturiano]].
 
 Contiene diversi negozi, tra cui:
-- Osteria “La Capra Canta” di Rosa Smith
+- Osteria “[[La Capra Canta|La Capra Canta]]” di Rosa Smith
 - Macelleria di Stranamore
 - “Pane e Acqua” di Massimo Turco
 - Distribuzione Alimenti

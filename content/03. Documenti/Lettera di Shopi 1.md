@@ -19,7 +19,7 @@ Una lettera di Re [[Shopi]], che [[Lyra]] consegna al gruppo a [[Morthar]] più 
 >
 > I termini sono i seguenti:
 >
-> **SI RICHIEDE CON PRIORITÀ MASSIMA** la fondazione di una sede secondaria della [[Scuola di Arti Arcane di Amenadiele]] entro i confini cittadini;
+> **SI RICHIEDE CON PRIORITÀ MASSIMA** la fondazione di una sede secondaria della [[Accademia delle Arti Arcanocosmiche di Emenadiele|Scuola di Arti Arcane di Amenadiele]] entro i confini cittadini;
 >
 > **SI RICHIEDE** la concretizzazione di una ambasciata Shopilandese in territorio comunale di Morthar;
 >
